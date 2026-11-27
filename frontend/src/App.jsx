@@ -948,6 +948,7 @@ function StatCard({ title, value, note }) {
 function App() {
   const [page, setPage] = useState("Dashboard");
   const [language, setLanguage] = useState("English");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [online, setOnline] = useState(navigator.onLine);
   const [transactions, setTransactions] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -2140,7 +2141,10 @@ function App() {
 
   return (
     <div style={styles.app}>
-      <aside style={styles.sidebar}>
+      <aside
+  className={`app-sidebar ${mobileMenuOpen ? "open" : ""}`}
+  style={styles.sidebar}
+>
         <div style={styles.logo}>
           🍚 Smart Ration
         </div>
@@ -2169,6 +2173,12 @@ function App() {
       </aside>
 
       <main style={styles.main}>
+        <button
+  className="mobile-menu-toggle"
+  onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+>
+  ☰ Menu
+</button>
         <div style={styles.topbar}>
           <div>
             <h1 style={styles.heading}>
