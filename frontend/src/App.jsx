@@ -2140,7 +2140,7 @@ function App() {
   }
 
   return (
-    <div style={styles.app}>
+    <div className="app-layout" style={styles.app}>
       <aside
   className={`app-sidebar ${mobileMenuOpen ? "open" : ""}`}
   style={styles.sidebar}
@@ -2172,7 +2172,7 @@ function App() {
         ))}
       </aside>
 
-      <main style={styles.main}>
+<main className="app-main" style={styles.main}>
         <button
   className="mobile-menu-toggle"
   onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
