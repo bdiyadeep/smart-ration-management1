@@ -4,6 +4,7 @@ import {
   saveOfflineTransaction,
 } from "./offlineStorage";
 import Stock from "./Stock";
+import { NativeBiometric, BiometryType } from "@capgo/capacitor-native-biometric";
 
 const API_URL =
   "https://opulent-winner-97pjp6qxq9g9f66-5000.app.github.dev";
@@ -47,8 +48,6 @@ const translations = {
     Village: "ಗ್ರಾಮ",
     Beneficiary: "ಫಲಾನುಭವಿ",
     "Beneficiary Authentication": "ಫಲಾನುಭವಿ ದೃಢೀಕರಣ",
-    "Enter Demo OTP": "OTP ನಮೂದಿಸಿ",
-    "Verify OTP": "OTP ಪರಿಶೀಲಿಸಿ",
     "Monthly Entitlement": "ಮಾಸಿಕ ಪಡಿತರ ಹಕ್ಕು",
     "Rice Entitlement": "ಅಕ್ಕಿ ಪಡಿತರ",
     "Wheat Entitlement": "ಗೋಧಿ ಪಡಿತರ",
@@ -73,15 +72,12 @@ const translations = {
     "Awaiting server sync": "ಸರ್ವರ್ ಸಿಂಕ್‌ಗಾಗಿ ಕಾಯುತ್ತಿದೆ",
     "Live browser connection status": "ಲೈವ್ ಬ್ರೌಸರ್ ಸಂಪರ್ಕ ಸ್ಥಿತಿ",
     "Demo beneficiary card": "ಡೆಮೊ ಫಲಾನುಭವಿ ಕಾರ್ಡ್",
-    "Demo OTP": "ಡೆಮೊ OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "ಫಲಾನುಭವಿಗಳನ್ನು ಹುಡುಕಿ, OTP ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ಹಕ್ಕನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ವಿತರಿಸಿ ಮತ್ತು ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "ಫಲಾನುಭವಿಗಳನ್ನು ಹುಡುಕಿ, ಗುರುತನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ಹಕ್ಕನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ವಿತರಿಸಿ ಮತ್ತು ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
     "Beneficiary found successfully.": "ಫಲಾನುಭವಿ ಯಶಸ್ವಿಯಾಗಿ ಕಂಡುಬಂದಿದ್ದಾರೆ.",
     "Beneficiary not found. Try demo card RC1001.": "ಫಲಾನುಭವಿ ಕಂಡುಬಂದಿಲ್ಲ. RC1001 ಡೆಮೊ ಕಾರ್ಡ್ ಪ್ರಯತ್ನಿಸಿ.",
     "Search for a beneficiary first.": "ಮೊದಲು ಫಲಾನುಭವಿಯನ್ನು ಹುಡುಕಿ.",
     "Please authenticate the beneficiary first.": "ಮೊದಲು ಫಲಾನುಭವಿಯನ್ನು ದೃಢೀಕರಿಸಿ.",
-    "Demo OTP verified successfully.": "ಡೆಮೊ OTP ಯಶಸ್ವಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.",
-    "Incorrect demo OTP. Use 123456.": "ತಪ್ಪಾದ ಡೆಮೊ OTP. 123456 ಬಳಸಿ.",
     "No transactions available yet.": "ಇನ್ನೂ ಯಾವುದೇ ವಹಿವಾಟುಗಳಿಲ್ಲ.",
     "Sync completed.": "ಸಿಂಕ್ ಪೂರ್ಣಗೊಂಡಿದೆ.",
     "Loading saved transactions...": "ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
@@ -136,8 +132,6 @@ const translations = {
     Village: "గ్రామం",
     Beneficiary: "లబ్ధిదారు",
     "Beneficiary Authentication": "లబ్ధిదారు ధృవీకరణ",
-    "Enter Demo OTP": "OTP నమోదు చేయండి",
-    "Verify OTP": "OTP ధృవీకరించండి",
     "Monthly Entitlement": "నెలవారీ రేషన్ అర్హత",
     "Rice Entitlement": "బియ్యం అర్హత",
     "Wheat Entitlement": "గోధుమ అర్హత",
@@ -162,15 +156,12 @@ const translations = {
     "Awaiting server sync": "సర్వర్ సింక్ కోసం వేచి ఉంది",
     "Live browser connection status": "ప్రత్యక్ష బ్రౌజర్ కనెక్షన్ స్థితి",
     "Demo beneficiary card": "డెమో లబ్ధిదారు కార్డు",
-    "Demo OTP": "డెమో OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "లబ్ధిదారులను వెతకండి, OTP ధృవీకరించండి, రేషన్ అర్హతను తనిఖీ చేయండి, రేషన్ పంపిణీ చేయండి మరియు సేవ్ చేసిన లావాదేవీలను చూడండి.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "లబ్ధిదారులను వెతకండి, గుర్తింపును ధృవీకరించండి, రేషన్ అర్హతను తనిఖీ చేయండి, రేషన్ పంపిణీ చేయండి మరియు సేవ్ చేసిన లావాదేవీలను చూడండి.",
     "Beneficiary found successfully.": "లబ్ధిదారు విజయవంతంగా కనుగొనబడ్డారు.",
     "Beneficiary not found. Try demo card RC1001.": "లబ్ధిదారు కనబడలేదు. RC1001 డెమో కార్డును ప్రయత్నించండి.",
     "Search for a beneficiary first.": "ముందుగా లబ్ధిదారుని వెతకండి.",
     "Please authenticate the beneficiary first.": "ముందుగా లబ్ధిదారుని ధృవీకరించండి.",
-    "Demo OTP verified successfully.": "డెమో OTP విజయవంతంగా ధృవీకరించబడింది.",
-    "Incorrect demo OTP. Use 123456.": "తప్పు డెమో OTP. 123456 ఉపయోగించండి.",
     "No transactions available yet.": "ఇంకా లావాదేవీలు లేవు.",
     "Sync completed.": "సింక్ పూర్తయింది.",
     "Loading saved transactions...": "సేవ్ చేసిన లావాదేవీలు లోడ్ అవుతున్నాయి...",
@@ -222,8 +213,6 @@ const translations = {
     Village: "கிராமம்",
     Beneficiary: "பயனாளர்",
     "Beneficiary Authentication": "பயனாளர் அங்கீகாரம்",
-    "Enter Demo OTP": "டெமோ OTP உள்ளிடவும்",
-    "Verify OTP": "OTP சரிபார்",
     "Monthly Entitlement": "மாதாந்திர ரேஷன் உரிமை",
     "Rice Entitlement": "அரிசி உரிமை",
     "Wheat Entitlement": "கோதுமை உரிமை",
@@ -248,15 +237,12 @@ const translations = {
     "Awaiting server sync": "சேவையக ஒத்திசைவுக்காக காத்திருக்கிறது",
     "Live browser connection status": "நேரடி உலாவி இணைப்பு நிலை",
     "Demo beneficiary card": "செயல்விளக்க பயனாளர் அட்டை",
-    "Demo OTP": "செயல்விளக்க OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "பயனாளிகளைத் தேடுங்கள், OTP சரிபார்க்கவும், ரேஷன் உரிமையைச் சரிபார்க்கவும், ரேஷனை விநியோகிக்கவும், சேமிக்கப்பட்ட பரிவர்த்தனைகளைப் பார்க்கவும்.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "பயனாளிகளைத் தேடுங்கள், அடையாளத்தை சரிபார்க்கவும், ரேஷன் உரிமையைச் சரிபார்க்கவும், ரேஷனை விநியோகிக்கவும், சேமிக்கப்பட்ட பரிவர்த்தனைகளைப் பார்க்கவும்.",
     "Beneficiary found successfully.": "பயனாளர் வெற்றிகரமாகக் கண்டறியப்பட்டார்.",
     "Beneficiary not found. Try demo card RC1001.": "பயனாளர் கிடைக்கவில்லை. RC1001 டெமோ அட்டையை முயற்சிக்கவும்.",
     "Search for a beneficiary first.": "முதலில் பயனாளியைத் தேடுங்கள்.",
     "Please authenticate the beneficiary first.": "முதலில் பயனாளியை அங்கீகரிக்கவும்.",
-    "Demo OTP verified successfully.": "டெமோ OTP வெற்றிகரமாகச் சரிபார்க்கப்பட்டது.",
-    "Incorrect demo OTP. Use 123456.": "தவறான டெமோ OTP. 123456 பயன்படுத்தவும்.",
     "No transactions available yet.": "இன்னும் பரிவர்த்தனைகள் இல்லை.",
     "Sync completed.": "ஒத்திசைவு முடிந்தது.",
     "Loading saved transactions...": "சேமிக்கப்பட்ட பரிவர்த்தனைகள் ஏற்றப்படுகின்றன...",
@@ -307,8 +293,6 @@ const translations = {
     Village: "ഗ്രാമം",
     Beneficiary: "ഗുണഭോക്താവ്",
     "Beneficiary Authentication": "ഗുണഭോക്തൃ സ്ഥിരീകരണം",
-    "Enter Demo OTP": "ഡെമോ OTP നൽകുക",
-    "Verify OTP": "OTP പരിശോധിക്കുക",
     "Monthly Entitlement": "പ്രതിമാസ റേഷൻ വിഹിതം",
     "Rice Entitlement": "അരി വിഹിതം",
     "Wheat Entitlement": "ഗോതമ്പ് വിഹിതം",
@@ -333,15 +317,12 @@ const translations = {
     "Awaiting server sync": "സെർവർ സിങ്കിനായി കാത്തിരിക്കുന്നു",
     "Live browser connection status": "തത്സമയ ബ്രൗസർ കണക്ഷൻ നില",
     "Demo beneficiary card": "ഡെമോ ഗുണഭോക്തൃ കാർഡ്",
-    "Demo OTP": "ഡെമോ OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "ഗുണഭോക്താക്കളെ തിരയുക, OTP പരിശോധിക്കുക, റേഷൻ വിഹിതം പരിശോധിക്കുക, റേഷൻ വിതരണം ചെയ്യുക, സംരക്ഷിച്ച ഇടപാടുകൾ കാണുക.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "ഗുണഭോക്താക്കളെ തിരയുക, അടയാളം പരിശോധിക്കുക, റേഷൻ വിഹിതം പരിശോധിക്കുക, റേഷൻ വിതരണം ചെയ്യുക, സംരക്ഷിച്ച ഇടപാടുകൾ കാണുക.",
     "Beneficiary found successfully.": "ഗുണഭോക്താവിനെ വിജയകരമായി കണ്ടെത്തി.",
     "Beneficiary not found. Try demo card RC1001.": "ഗുണഭോക്താവിനെ കണ്ടെത്തിയില്ല. RC1001 ഡെമോ കാർഡ് ശ്രമിക്കുക.",
     "Search for a beneficiary first.": "ആദ്യം ഗുണഭോക്താവിനെ തിരയുക.",
     "Please authenticate the beneficiary first.": "ആദ്യം ഗുണഭോക്താവിനെ സ്ഥിരീകരിക്കുക.",
-    "Demo OTP verified successfully.": "ഡെമോ OTP വിജയകരമായി പരിശോധിച്ചു.",
-    "Incorrect demo OTP. Use 123456.": "തെറ്റായ ഡെമോ OTP. 123456 ഉപയോഗിക്കുക.",
     "No transactions available yet.": "ഇതുവരെ ഇടപാടുകളൊന്നുമില്ല.",
     "Sync completed.": "സമന്വയം പൂർത്തിയായി.",
     "Loading saved transactions...": "സംരക്ഷിച്ച ഇടപാടുകൾ ലോഡ് ചെയ്യുന്നു...",
@@ -392,8 +373,6 @@ const translations = {
     Village: "गाव",
     Beneficiary: "लाभार्थी",
     "Beneficiary Authentication": "लाभार्थी प्रमाणीकरण",
-    "Enter Demo OTP": "डेमो OTP प्रविष्ट करा",
-    "Verify OTP": "OTP सत्यापित करा",
     "Monthly Entitlement": "मासिक रेशन पात्रता",
     "Rice Entitlement": "तांदळाची पात्रता",
     "Wheat Entitlement": "गव्हाची पात्रता",
@@ -418,15 +397,12 @@ const translations = {
     "Awaiting server sync": "सर्व्हर सिंकची प्रतीक्षा आहे",
     "Live browser connection status": "थेट ब्राउझर कनेक्शन स्थिती",
     "Demo beneficiary card": "डेमो लाभार्थी कार्ड",
-    "Demo OTP": "डेमो OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "लाभार्थी शोधा, OTP सत्यापित करा, रेशन पात्रता तपासा, रेशन वितरित करा आणि जतन केलेले व्यवहार पहा.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "लाभार्थी शोधा, ओळख सत्यापित करा, रेशन पात्रता तपासा, रेशन वितरित करा आणि जतन केलेले व्यवहार पहा.",
     "Beneficiary found successfully.": "लाभार्थी यशस्वीरित्या सापडला.",
     "Beneficiary not found. Try demo card RC1001.": "लाभार्थी सापडला नाही. RC1001 डेमो कार्ड वापरून पहा.",
     "Search for a beneficiary first.": "प्रथम लाभार्थी शोधा.",
     "Please authenticate the beneficiary first.": "प्रथम लाभार्थ्याचे प्रमाणीकरण करा.",
-    "Demo OTP verified successfully.": "डेमो OTP यशस्वीरित्या सत्यापित झाला.",
-    "Incorrect demo OTP. Use 123456.": "चुकीचा डेमो OTP. 123456 वापरा.",
     "No transactions available yet.": "अद्याप कोणतेही व्यवहार उपलब्ध नाहीत.",
     "Sync completed.": "सिंक पूर्ण झाले.",
     "Loading saved transactions...": "जतन केलेले व्यवहार लोड होत आहेत...",
@@ -477,8 +453,6 @@ const translations = {
     Village: "गाँव",
     Beneficiary: "लाभार्थी",
     "Beneficiary Authentication": "लाभार्थी प्रमाणीकरण",
-    "Enter Demo OTP": "डेमो OTP दर्ज करें",
-    "Verify OTP": "OTP सत्यापित करें",
     "Monthly Entitlement": "मासिक राशन पात्रता",
     "Rice Entitlement": "चावल पात्रता",
     "Wheat Entitlement": "गेहूँ पात्रता",
@@ -503,15 +477,12 @@ const translations = {
     "Awaiting server sync": "सर्वर सिंक की प्रतीक्षा है",
     "Live browser connection status": "लाइव ब्राउज़र कनेक्शन स्थिति",
     "Demo beneficiary card": "डेमो लाभार्थी कार्ड",
-    "Demo OTP": "डेमो OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "लाभार्थियों को खोजें, OTP सत्यापित करें, राशन पात्रता जांचें, राशन वितरित करें और सहेजे गए लेन-देन देखें।",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "लाभार्थियों को खोजें, पहचान सत्यापित करें, राशन पात्रता जांचें, राशन वितरित करें और सहेजे गए लेन-देन देखें।",
     "Beneficiary found successfully.": "लाभार्थी सफलतापूर्वक मिल गया।",
     "Beneficiary not found. Try demo card RC1001.": "लाभार्थी नहीं मिला। RC1001 डेमो कार्ड आज़माएँ।",
     "Search for a beneficiary first.": "पहले लाभार्थी खोजें।",
     "Please authenticate the beneficiary first.": "पहले लाभार्थी का प्रमाणीकरण करें।",
-    "Demo OTP verified successfully.": "डेमो OTP सफलतापूर्वक सत्यापित हुआ।",
-    "Incorrect demo OTP. Use 123456.": "गलत डेमो OTP। 123456 का उपयोग करें।",
     "No transactions available yet.": "अभी कोई लेन-देन उपलब्ध नहीं है।",
     "Sync completed.": "सिंक पूरा हुआ।",
     "Loading saved transactions...": "सहेजे गए लेन-देन लोड हो रहे हैं...",
@@ -562,8 +533,6 @@ const translations = {
     Village: "গ্রাম",
     Beneficiary: "উপভোক্তা",
     "Beneficiary Authentication": "উপভোক্তা যাচাইকরণ",
-    "Enter Demo OTP": "ডেমো OTP লিখুন",
-    "Verify OTP": "OTP যাচাই করুন",
     "Monthly Entitlement": "মাসিক রেশন প্রাপ্যতা",
     "Rice Entitlement": "চালের প্রাপ্যতা",
     "Wheat Entitlement": "গমের প্রাপ্যতা",
@@ -588,15 +557,12 @@ const translations = {
     "Awaiting server sync": "সার্ভার সিঙ্কের অপেক্ষায়",
     "Live browser connection status": "লাইভ ব্রাউজার সংযোগের অবস্থা",
     "Demo beneficiary card": "ডেমো উপভোক্তা কার্ড",
-    "Demo OTP": "ডেমো OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "উপভোক্তাদের খুঁজুন, OTP যাচাই করুন, রেশনের অধিকার পরীক্ষা করুন, রেশন বিতরণ করুন এবং সংরক্ষিত লেনদেন দেখুন।",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "উপভোক্তাদের খুঁজুন, পরিচয় যাচাই করুন, রেশনের অধিকার পরীক্ষা করুন, রেশন বিতরণ করুন এবং সংরক্ষিত লেনদেন দেখুন।",
     "Beneficiary found successfully.": "উপভোক্তাকে সফলভাবে পাওয়া গেছে।",
     "Beneficiary not found. Try demo card RC1001.": "উপভোক্তাকে পাওয়া যায়নি। RC1001 ডেমো কার্ড চেষ্টা করুন।",
     "Search for a beneficiary first.": "প্রথমে উপভোক্তাকে খুঁজুন।",
     "Please authenticate the beneficiary first.": "প্রথমে উপভোক্তাকে যাচাই করুন।",
-    "Demo OTP verified successfully.": "ডেমো OTP সফলভাবে যাচাই হয়েছে।",
-    "Incorrect demo OTP. Use 123456.": "ভুল ডেমো OTP। 123456 ব্যবহার করুন।",
     "No transactions available yet.": "এখনও কোনো লেনদেন নেই।",
     "Sync completed.": "সিঙ্ক সম্পন্ন হয়েছে।",
     "Loading saved transactions...": "সংরক্ষিত লেনদেন লোড হচ্ছে...",
@@ -647,8 +613,6 @@ const translations = {
     Village: "ગામ",
     Beneficiary: "લાભાર્થી",
     "Beneficiary Authentication": "લાભાર્થીનું પ્રમાણીકરણ",
-    "Enter Demo OTP": "ડેમો OTP દાખલ કરો",
-    "Verify OTP": "OTP ચકાસો",
     "Monthly Entitlement": "માસિક રેશન હક",
     "Rice Entitlement": "ચોખાનો હક",
     "Wheat Entitlement": "ઘઉંનો હક",
@@ -673,15 +637,12 @@ const translations = {
     "Awaiting server sync": "સર્વર સિંકની રાહ જોઈ રહ્યું છે",
     "Live browser connection status": "લાઇવ બ્રાઉઝર કનેક્શન સ્થિતિ",
     "Demo beneficiary card": "ડેમો લાભાર્થી કાર્ડ",
-    "Demo OTP": "ડેમો OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "લાભાર્થીઓ શોધો, OTP ચકાસો, રેશનનો હક તપાસો, રેશન વિતરો અને સાચવેલા વ્યવહારો જુઓ.",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "લાભાર્થીઓ શોધો, ઓળખ ચકાસો, રેશનનો હક તપાસો, રેશન વિતરો અને સાચવેલા વ્યવહારો જુઓ.",
     "Beneficiary found successfully.": "લાભાર્થી સફળતાપૂર્વક મળ્યો.",
     "Beneficiary not found. Try demo card RC1001.": "લાભાર્થી મળ્યો નથી. RC1001 ડેમો કાર્ડ અજમાવો.",
     "Search for a beneficiary first.": "પહેલા લાભાર્થી શોધો.",
     "Please authenticate the beneficiary first.": "પહેલા લાભાર્થીનું પ્રમાણીકરણ કરો.",
-    "Demo OTP verified successfully.": "ડેમો OTP સફળતાપૂર્વક ચકાસાયો.",
-    "Incorrect demo OTP. Use 123456.": "ખોટો ડેમો OTP. 123456 વાપરો.",
     "No transactions available yet.": "હજુ સુધી કોઈ વ્યવહાર ઉપલબ્ધ નથી.",
     "Sync completed.": "સિંક પૂર્ણ થયું.",
     "Loading saved transactions...": "સાચવેલા વ્યવહારો લોડ થઈ રહ્યા છે...",
@@ -732,8 +693,6 @@ const translations = {
     Village: "گاؤں",
     Beneficiary: "مستفید",
     "Beneficiary Authentication": "مستفید کی تصدیق",
-    "Enter Demo OTP": "ڈیمو OTP درج کریں",
-    "Verify OTP": "OTP کی تصدیق کریں",
     "Monthly Entitlement": "ماہانہ راشن کا حق",
     "Rice Entitlement": "چاول کا حق",
     "Wheat Entitlement": "گندم کا حق",
@@ -758,15 +717,12 @@ const translations = {
     "Awaiting server sync": "سرور سنک کا انتظار ہے",
     "Live browser connection status": "براؤزر کنکشن کی موجودہ حالت",
     "Demo beneficiary card": "ڈیمو مستفید کارڈ",
-    "Demo OTP": "ڈیمو OTP",
-    "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions.":
-      "مستفیدین تلاش کریں، OTP کی تصدیق کریں، راشن کا حق چیک کریں، راشن تقسیم کریں اور محفوظ شدہ لین دین دیکھیں۔",
+    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "مستفیدین تلاش کریں، شناخت کی تصدیق کریں، راشن کا حق چیک کریں، راشن تقسیم کریں اور محفوظ شدہ لین دین دیکھیں۔",
     "Beneficiary found successfully.": "مستفید کامیابی سے مل گیا۔",
     "Beneficiary not found. Try demo card RC1001.": "مستفید نہیں ملا۔ RC1001 ڈیمو کارڈ آزمائیں۔",
     "Search for a beneficiary first.": "پہلے مستفید کو تلاش کریں۔",
     "Please authenticate the beneficiary first.": "پہلے مستفید کی تصدیق کریں۔",
-    "Demo OTP verified successfully.": "ڈیمو OTP کی کامیابی سے تصدیق ہو گئی۔",
-    "Incorrect demo OTP. Use 123456.": "غلط ڈیمو OTP۔ 123456 استعمال کریں۔",
     "No transactions available yet.": "ابھی کوئی لین دین دستیاب نہیں ہے۔",
     "Sync completed.": "سنک مکمل ہو گیا۔",
     "Loading saved transactions...": "محفوظ شدہ لین دین لوڈ ہو رہے ہیں...",
@@ -801,6 +757,8 @@ const menuItems = [
   "Authentication",
   "Entitlement",
   "Ration Distribution",
+  "Complaints & Requests",
+  "Grocery Receipt Generation",
   "Transactions",
   "Pending Transactions",
   "Stock",
@@ -811,15 +769,15 @@ const styles = {
   app: {
     minHeight: "100vh",
     display: "flex",
-    background: "#f3f6f8",
-    color: "#263238",
-    fontFamily: "Arial, Helvetica, sans-serif",
+    background: "#FAF8F5",
+    color: "#3D3542",
+    fontFamily: "Times New Roman, Georgia, serif",
   },
   sidebar: {
     width: "245px",
     minHeight: "100vh",
-    background: "linear-gradient(180deg, #103b27, #087c67)",
-    color: "white",
+    background: "linear-gradient(180deg, #EDE0EB, #E5D4E5)",
+    color: "#55445A",
     padding: "24px 16px",
     boxSizing: "border-box",
     flexShrink: 0,
@@ -842,7 +800,7 @@ const styles = {
     marginBottom: "7px",
     border: "none",
     borderRadius: "8px",
-    color: "white",
+    color: "#55445A",
     cursor: "pointer",
     fontSize: "14px",
   },
@@ -863,7 +821,7 @@ const styles = {
   heading: {
     margin: 0,
     fontSize: "25px",
-    color: "#183b2b",
+    color: "#59445C",
   },
   muted: {
     color: "#718096",
@@ -886,7 +844,7 @@ const styles = {
   statNumber: {
     fontSize: "27px",
     fontWeight: "bold",
-    color: "#087c67",
+    color: "#A64D79",
     marginTop: "12px",
   },
   label: {
@@ -898,7 +856,7 @@ const styles = {
   input: {
     width: "100%",
     padding: "11px 12px",
-    border: "1px solid #d5dde2",
+    border: "1px solid #E1D4E1",
     borderRadius: "7px",
     boxSizing: "border-box",
     marginBottom: "15px",
@@ -906,7 +864,7 @@ const styles = {
   },
   button: {
     padding: "11px 17px",
-    background: "#087c67",
+    background: "#A64D79",
     color: "white",
     border: "none",
     borderRadius: "7px",
@@ -917,9 +875,9 @@ const styles = {
   },
   secondaryButton: {
     padding: "10px 15px",
-    background: "#e8f3ef",
-    color: "#087c67",
-    border: "1px solid #c8e1d8",
+    background: "#F3E8F1",
+    color: "#A64D79",
+    border: "1px solid #E1C9DE",
     borderRadius: "7px",
     cursor: "pointer",
     fontWeight: "bold",
@@ -937,19 +895,19 @@ const styles = {
   th: {
     textAlign: "left",
     padding: "12px",
-    background: "#edf5f1",
-    color: "#234b38",
-    borderBottom: "1px solid #dce7e1",
+    background: "#F1E7F0",
+    color: "#59445C",
+    borderBottom: "1px solid #E1D4E1",
   },
   td: {
     padding: "12px",
-    borderBottom: "1px solid #edf0f2",
+    borderBottom: "1px solid #EEE6ED",
   },
   message: {
     padding: "12px",
     borderRadius: "7px",
-    background: "#e8f3ef",
-    color: "#176447",
+    background: "#F3E8F1",
+    color: "#875276",
     marginTop: "14px",
     fontSize: "13px",
   },
@@ -957,7 +915,7 @@ const styles = {
     width: "100%",
     padding: "10px",
     borderRadius: "7px",
-    border: "1px solid #d5dde2",
+    border: "1px solid #E1D4E1",
     marginBottom: "18px",
   },
 };
@@ -999,13 +957,14 @@ function App() {
 
   const [searchCard, setSearchCard] = useState("");
   const [beneficiary, setBeneficiary] = useState(null);
-  const [otp, setOtp] = useState("");
   const [authenticated, setAuthenticated] = useState(false);
   const [riceQty, setRiceQty] = useState("0");
   const [wheatQty, setWheatQty] = useState("0");
   const [distributionMessage, setDistributionMessage] = useState("");
   const [searchMessage, setSearchMessage] = useState("");
   const [receipt, setReceipt] = useState(null);
+  const [requestSection, setRequestSection] = useState("");
+  const [notificationsEnabled, setNotificationsEnabled] = useState(true);
 
   const t = (key) => translations[language]?.[key] || key;
 
@@ -1167,7 +1126,6 @@ function App() {
     setSearchMessage("");
     setBeneficiary(null);
     setAuthenticated(false);
-    setOtp("");
 
     if (searchCard.trim().toUpperCase() === DEMO_BENEFICIARY.card) {
       setBeneficiary(DEMO_BENEFICIARY);
@@ -1179,21 +1137,52 @@ function App() {
     }
   }
 
-  // Verify the beneficiary OTP.
-  function handleAuthentication(event) {
-    event.preventDefault();
+  // Verify the device user with fingerprint or face authentication.
+  async function handleAuthentication(event, method) {
+    event?.preventDefault();
 
     if (!beneficiary) {
       setSearchMessage("Search for a beneficiary first.");
       return;
     }
 
-    if (otp === "123456") {
+    const selectedBiometry =
+      method === "fingerprint"
+        ? BiometryType.FINGERPRINT
+        : BiometryType.FACE_AUTHENTICATION;
+
+    try {
+      const availability = await NativeBiometric.isAvailable();
+
+      if (!availability.isAvailable) {
+        setAuthenticated(false);
+        setSearchMessage(
+          "Biometric authentication is not available. Enroll a fingerprint or face on your phone."
+        );
+        return;
+      }
+
+      await NativeBiometric.verifyIdentity({
+        reason: "Verify device identity",
+        title:
+          method === "fingerprint"
+            ? "Fingerprint Authentication"
+            : "Face Recognition",
+        subtitle: "Confirm your identity",
+        description: "Authenticate to continue",
+        negativeButtonText: "Cancel",
+        maxAttempts: 3,
+        allowedBiometryTypes: [selectedBiometry],
+      });
+
       setAuthenticated(true);
-      setSearchMessage("Demo OTP verified successfully.");
-    } else {
+      setSearchMessage("Device biometric verification successful!");
+    } catch (error) {
+      console.error("Biometric verification error:", error);
       setAuthenticated(false);
-      setSearchMessage("Incorrect demo OTP. Use 123456.");
+      setSearchMessage(
+        "Biometric verification failed or is unavailable. Try the other method or enroll it in your phone settings."
+      );
     }
   }
 
@@ -1326,7 +1315,7 @@ function App() {
       <div
         style={{
           ...styles.card,
-          borderLeft: "4px solid #087c67",
+          borderLeft: "4px solid #A64D79",
         }}
       >
         <h3 style={{ marginTop: 0 }}>
@@ -1428,17 +1417,13 @@ function App() {
 
           <p>
             {t(
-              "Search beneficiaries, verify OTP, check entitlement, distribute ration, and view saved transactions."
+              "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions."
             )}
           </p>
 
           <p style={styles.muted}>
             {t("Demo beneficiary card")}:{" "}
             <strong>RC1001</strong>
-          </p>
-
-          <p style={styles.muted}>
-            {t("Demo OTP")}: <strong>123456</strong>
           </p>
 
           <button
@@ -1478,29 +1463,26 @@ function App() {
               <strong>{beneficiary.card}</strong>
             </p>
 
-            <form onSubmit={handleAuthentication}>
-              <label style={styles.label}>
-                {t("Enter Demo OTP")}
-              </label>
+            <p style={styles.muted}>
+              Choose a biometric method to continue.
+            </p>
 
-              <input
-                style={styles.input}
-                value={otp}
-                onChange={(event) =>
-                  setOtp(event.target.value)
-                }
-                placeholder="123456"
-                inputMode="numeric"
-                maxLength={6}
-              />
+            <button
+              style={styles.button}
+              onClick={() => handleAuthentication(null, "fingerprint")}
+            >
+              🔐 Verify with Fingerprint
+            </button>
 
-              <button style={styles.button} type="submit">
-                {t("Verify OTP")}
-              </button>
-            </form>
+            <button
+              style={styles.secondaryButton}
+              onClick={() => handleAuthentication(null, "face")}
+            >
+              😊 Verify with Face Recognition
+            </button>
 
             <p style={styles.muted}>
-              {t("Demo OTP")}: <strong>123456</strong>
+              Device biometrics verify the device user; they do not independently verify the ration-card holder.
             </p>
 
             {authenticated && (
@@ -1780,59 +1762,253 @@ function App() {
         <h3 style={{ marginTop: 0 }}>
           {t("Shop Stock")}
         </h3>
-
         <p>Stock management module is not connected yet.</p>
-
         <p style={styles.muted}>
-          A backend stock database and stock validation will be needed here.
+          A backend stock database and stock APIs are required to enable this module.
         </p>
       </div>
     );
   }
 
+  function handleLogout() {
+    const confirmed = window.confirm("Are you sure you want to log out?");
+    if (!confirmed) return;
+    setAuthenticated(false);
+    setBeneficiary(null);
+    setSearchCard("");
+    setSearchMessage("");
+    setDistributionMessage("");
+    setReceipt(null);
+    setRequestSection("");
+    setPage("Authentication");
+  }
+
   function renderSettings() {
+    const sectionStyle = {
+      padding: "20px",
+      border: "1px solid #E8E1ED",
+      borderRadius: "14px",
+      background: "#FFFFFF",
+      minWidth: 0,
+    };
+
+    const headingStyle = {
+      margin: "0 0 8px",
+      color: "#493653",
+      fontSize: "16px",
+      fontWeight: 700,
+    };
+
+    const descriptionStyle = {
+      color: "#718096",
+      fontSize: "13px",
+      lineHeight: 1.6,
+      margin: "6px 0 14px",
+    };
+
+    const gridStyle = {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+      gap: "16px",
+      marginTop: "18px",
+    };
+
+    return (
+      <div style={{ ...styles.card, padding: "24px" }}>
+        <div style={{ marginBottom: "24px" }}>
+          <h2 style={{
+            margin: "0 0 8px",
+            color: "#493653",
+            fontSize: "25px",
+          }}>
+            ⚙️ Settings
+          </h2>
+          <p style={{
+            color: "#718096",
+            fontSize: "14px",
+            margin: 0,
+          }}>
+            Manage your language, account, notifications and app preferences.
+          </p>
+        </div>
+
+        <div style={{
+          ...sectionStyle,
+          background: "#FBF8FD",
+          borderColor: "#DCD0E8",
+        }}>
+          <h3 style={headingStyle}>🌐 Language</h3>
+          <p style={descriptionStyle}>
+            Select the language you want to use throughout the application.
+          </p>
+          <label style={styles.label}>Choose application language</label>
+          <select
+            style={{ ...styles.select, maxWidth: "360px" }}
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
+          >
+            {languages.map((item) => (
+              <option key={item} value={item}>{item}</option>
+            ))}
+          </select>
+          <p style={{
+            color: "#718096",
+            fontSize: "12px",
+            marginBottom: 0,
+          }}>
+            Current language: <strong>{language}</strong>
+          </p>
+        </div>
+
+        <div style={gridStyle}>
+          <div style={sectionStyle}>
+            <h3 style={headingStyle}>👤 My Account</h3>
+            <p style={descriptionStyle}>
+              View the shopkeeper account currently used in this demo.
+            </p>
+            <p style={{ margin: "8px 0", fontSize: "14px" }}>
+              <strong>Account:</strong> {t("Demo Shopkeeper")}
+            </p>
+            <p style={{
+              color: "#718096",
+              fontSize: "12px",
+              marginBottom: 0,
+            }}>
+              Demo account information. Real profile editing is not connected yet.
+            </p>
+          </div>
+
+          <div style={sectionStyle}>
+            <h3 style={headingStyle}>📩 Complaints & Support</h3>
+            <p style={descriptionStyle}>
+              Open shop-related requests, registration and approval options.
+            </p>
+            <button
+              style={styles.button}
+              onClick={() => setPage("Complaints & Requests")}
+            >
+              Open Complaints & Requests →
+            </button>
+          </div>
+
+          <div style={sectionStyle}>
+            <h3 style={headingStyle}>🔔 Notifications</h3>
+            <p style={descriptionStyle}>
+              Choose whether you want the app notification preference enabled.
+            </p>
+            <p style={{ fontSize: "14px", margin: "8px 0 14px" }}>
+              Status: <strong>{notificationsEnabled ? "ON" : "OFF"}</strong>
+            </p>
+            <button
+              style={styles.secondaryButton}
+              onClick={() => setNotificationsEnabled((current) => !current)}
+            >
+              {notificationsEnabled ? "Turn OFF" : "Turn ON"}
+            </button>
+            <p style={{
+              color: "#718096",
+              fontSize: "12px",
+              marginBottom: 0,
+            }}>
+              This saves an app preference. Push notifications are not connected yet.
+            </p>
+          </div>
+
+          <div style={sectionStyle}>
+            <h3 style={headingStyle}>🔐 Security & Privacy</h3>
+            <p style={descriptionStyle}>
+              Understand how device verification works in this application.
+            </p>
+            <p style={{
+              color: "#718096",
+              fontSize: "13px",
+              lineHeight: 1.6,
+              marginBottom: 0,
+            }}>
+              Fingerprint or face verification uses your device's biometric
+              authentication. It does not independently verify a ration beneficiary.
+            </p>
+          </div>
+
+          <div style={sectionStyle}>
+            <h3 style={headingStyle}>ℹ️ App Information</h3>
+            <p style={descriptionStyle}>
+              Check the current application and connection details.
+            </p>
+            <p style={{ fontSize: "14px", margin: "8px 0" }}>
+              <strong>Application:</strong> Smart Ration Management System
+            </p>
+            <p style={{ fontSize: "14px", margin: "8px 0" }}>
+              <strong>Connection:</strong>{" "}
+              {online ? "Online" : "Offline"}
+            </p>
+            <p style={{ fontSize: "14px", margin: "8px 0 0" }}>
+              <strong>Storage:</strong> Browser IndexedDB
+            </p>
+          </div>
+        </div>
+
+        <div style={{
+          ...sectionStyle,
+          marginTop: "20px",
+          borderColor: "#E8C8D0",
+          background: "#FFF9FA",
+        }}>
+          <h3 style={{ ...headingStyle, color: "#A04465" }}>
+            🚪 Logout
+          </h3>
+          <p style={descriptionStyle}>
+            Sign out of the current demo session and return to the authentication page.
+          </p>
+          <button
+            style={{ ...styles.button, background: "#A04465" }}
+            onClick={handleLogout}
+          >
+            Logout
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  function renderComplaintsRequests() {
+    const requests = [
+      "Shopkeeper Requests",
+      "New Shop Registration",
+      "Grocery Shop Approval",
+      "Shop Details Update",
+      "Request to Participate in Grocery Benefits",
+    ];
+
     return (
       <div style={styles.card}>
-        <h3 style={{ marginTop: 0 }}>
-          {t("Settings")}
+        <h3 style={{ color: "#60465B" }}>
+          Complaints & Requests
         </h3>
 
-        <label style={styles.label}>
-          {t("Language")}
-        </label>
-
-        <select
-          style={styles.select}
-          value={language}
-          onChange={(event) =>
-            setLanguage(event.target.value)
-          }
-        >
-          {languages.map((item) => (
-            <option key={item} value={item}>
+        <div style={styles.grid}>
+          {requests.map((item) => (
+            <button
+              key={item}
+              style={{
+                ...styles.secondaryButton,
+                padding: "18px",
+                minHeight: "75px",
+                fontSize: "15px",
+                textAlign: "center",
+              }}
+              onClick={() => setRequestSection(item)}
+            >
               {item}
-            </option>
+            </button>
           ))}
-        </select>
+        </div>
 
-        <p>
-          <strong>{t("Shopkeeper")}:</strong>{" "}
-          {t("Demo Shopkeeper")}
-        </p>
-
-        <p>
-          <strong>{t("Connection")}:</strong>{" "}
-          {online ? t("Online") : t("Offline")}
-        </p>
-
-        <p>
-          <strong>{t("Storage")}:</strong>{" "}
-          Browser IndexedDB
-        </p>
-
-        <p style={styles.muted}>
-          Login and beneficiary information are currently demo-only.
-        </p>
+        {requestSection && (
+          <div style={styles.message}>
+            Selected: {requestSection}
+          </div>
+        )}
       </div>
     );
   }
@@ -1938,11 +2114,15 @@ function App() {
       case "Ration Distribution":
         return renderDistribution();
 
-      case "Transactions":
-        return renderTransactions();
+      case "Complaints & Requests":
+        return renderComplaintsRequests();
 
+      case "Grocery Receipt Generation":
       case "Receipt":
         return renderReceipt();
+
+      case "Transactions":
+        return renderTransactions();
 
       case "Pending Transactions":
         return renderPendingTransactions();
@@ -1968,29 +2148,6 @@ function App() {
         <div style={styles.subtitle}>
           {t("Shopkeeper Panel")}
         </div>
-
-        <label
-          style={{
-            ...styles.label,
-            color: "white",
-          }}
-        >
-          {t("Language")}
-        </label>
-
-        <select
-          style={styles.select}
-          value={language}
-          onChange={(event) =>
-            setLanguage(event.target.value)
-          }
-        >
-          {languages.map((item) => (
-            <option key={item} value={item}>
-              {item}
-            </option>
-          ))}
-        </select>
 
         {menuItems.map((item) => (
           <button
