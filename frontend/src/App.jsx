@@ -1385,7 +1385,7 @@ function App() {
   function renderDashboard() {
     return (
       <>
-        <div style={styles.grid}>
+        <div className="dashboard-stats-grid" style={styles.grid}>
           <StatCard
             title={t("Total Beneficiaries")}
             value="1"
