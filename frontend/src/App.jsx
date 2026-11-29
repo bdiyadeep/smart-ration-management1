@@ -2141,6 +2141,12 @@ function App() {
 
   return (
     <div className="app-layout" style={styles.app}>
+      {mobileMenuOpen && (
+  <div
+    className="mobile-sidebar-overlay"
+    onClick={() => setMobileMenuOpen(false)}
+  />
+)}
       <aside
   className={`app-sidebar ${mobileMenuOpen ? "open" : ""}`}
   style={styles.sidebar}
@@ -2156,7 +2162,11 @@ function App() {
         {menuItems.map((item) => (
           <button
             key={item}
-            onClick={() => setPage(item)}
+            onClick={() => {
+              setPage(item);
+              setMobileMenuOpen(false);
+              window.scrollTo({ top: 0, behavior: "instant" });
+            }}
             style={{
               ...styles.menuButton,
               background:
