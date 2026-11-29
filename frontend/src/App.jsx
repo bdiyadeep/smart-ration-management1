@@ -7,7 +7,7 @@ import Stock from "./Stock";
 import { NativeBiometric, BiometryType } from "@capgo/capacitor-native-biometric";
 
 const API_URL =
-  "https://opulent-winner-97pjp6qxq9g9f66-5000.app.github.dev";
+  "https://vigilant-bassoon-r4jpj7rxrgrxhx7p9-5000.app.github.dev";
 
 const DEMO_BENEFICIARY = {
   card: "RC1001",

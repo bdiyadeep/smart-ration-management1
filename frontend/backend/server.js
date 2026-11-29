@@ -15,7 +15,9 @@ app.use(cors({
     if (
       !origin ||
       new URL(origin).hostname.endsWith(".app.github.dev") ||
-      origin === "http://localhost:5173"
+      origin === "http://localhost:5173" ||
+      origin === "https://localhost" ||
+      origin === "capacitor://localhost"
     ) {
       callback(null, true);
     } else {
