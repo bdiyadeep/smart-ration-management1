@@ -1,0 +1,32 @@
+[
+  {
+    "shopkeeperName": "Demo Shopkeeper",
+    "beneficiaryId": "RC1001",
+    "beneficiaryName": "Ravi Kumar",
+    "requestType": "Grocery Benefit",
+    "requestId": "e31b41b2-8260-4763-a1bc-b2069d83b52d",
+    "status": "Pending",
+    "submittedAt": "2026-12-11T15:50:40.814Z",
+    "updatedAt": "2026-12-11T15:50:40.814Z"
+  },
+  {
+    "shopkeeperName": "Demo Shopkeeper",
+    "beneficiaryId": "RC1001",
+    "beneficiaryName": "Ravi Kumar",
+    "requestType": "Grocery Benefit",
+    "requestId": "8ebeff38-f6f6-42ac-be8e-72de22cb4e7e",
+    "status": "Pending",
+    "submittedAt": "2026-12-11T17:34:06.140Z",
+    "updatedAt": "2026-12-11T17:34:06.140Z"
+  },
+  {
+    "shopkeeperName": "Demo Shopkeeper",
+    "beneficiaryId": "RC1001",
+    "beneficiaryName": "Ravi Kumar",
+    "requestType": "Grocery Benefit",
+    "requestId": "b4a9d16c-977f-4b54-a5b3-331dde1f4ec5",
+    "status": "Pending",
+    "submittedAt": "2026-12-11T17:34:10.422Z",
+    "updatedAt": "2026-12-11T17:34:10.422Z"
+  }
+]

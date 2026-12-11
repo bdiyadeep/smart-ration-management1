@@ -3,11 +3,13 @@ const express = require("express");
 const cors = require("cors");
 const fs = require("fs/promises");
 const path = require("path");
+const crypto = require("crypto");
 
 const app = express();
 const PORT = 5000;
 
 const DATA_FILE = path.join(__dirname, "transactions.json");
+const GROCERY_FILE = path.join(__dirname, "groceryRequests.json");
 
 // Middleware
 app.use(cors({
@@ -24,31 +26,37 @@ app.use(cors({
       callback(new Error("Not allowed by CORS"));
     }
   },
-  methods: ["GET", "POST", "OPTIONS"],
+  methods: ["GET", "POST", "PATCH", "OPTIONS"],
   allowedHeaders: ["Content-Type"]
 }));
+
 app.use(express.json());
 
-// Read transactions from JSON file
-async function readTransactions() {
+// Read JSON data
+async function readFileData(file) {
   try {
-    const data = await fs.readFile(DATA_FILE, "utf8");
+    const data = await fs.readFile(file, "utf8");
     return JSON.parse(data);
   } catch (error) {
     if (error.code === "ENOENT") {
       return [];
     }
-
     throw error;
   }
 }
 
-// Save transactions to JSON file
+// Save JSON data
+async function writeFileData(file, data) {
+  await fs.writeFile(file, JSON.stringify(data, null, 2));
+}
+
+// Transaction functions
+async function readTransactions() {
+  return readFileData(DATA_FILE);
+}
+
 async function writeTransactions(transactions) {
-  await fs.writeFile(
-    DATA_FILE,
-    JSON.stringify(transactions, null, 2)
-  );
+  return writeFileData(DATA_FILE, transactions);
 }
 
 // Home route
@@ -105,12 +113,9 @@ app.post("/api/transactions/sync", async (req, res) => {
 
       const syncedTransaction = {
         ...transaction,
-
         beneficiaryId:
           transaction.beneficiaryId || transaction.card,
-
         status: "Synced",
-
         serverReceivedAt:
           previousIndex !== undefined
             ? existing[previousIndex].serverReceivedAt ||
@@ -126,24 +131,20 @@ app.post("/api/transactions/sync", async (req, res) => {
         };
 
         updatedCount++;
-
       } else {
         existingMap.set(transactionId, existing.length);
-
         existing.push(syncedTransaction);
-
         saved++;
       }
     }
 
-    
     await writeTransactions(existing);
 
     res.json({
       success: true,
       message: "Transactions synchronized successfully.",
       received: incoming.length,
-      saved: saved,
+      saved,
       updated: updatedCount,
       syncedIds: incoming.map((item) => item.id)
     });
@@ -165,7 +166,7 @@ app.get("/api/transactions", async (req, res) => {
 
     res.json({
       success: true,
-      transactions: transactions
+      transactions
     });
 
   } catch (error) {
@@ -174,6 +175,139 @@ app.get("/api/transactions", async (req, res) => {
     res.status(500).json({
       success: false,
       message: "Could not read transactions."
+    });
+  }
+});
+
+// ------------------------------------
+// GROCERY BENEFIT REQUEST SYSTEM
+// ------------------------------------
+
+// Submit a new Grocery Benefit request
+app.post("/api/grocery-benefit-requests", async (req, res) => {
+  try {
+    const requestData = req.body;
+
+    if (!requestData || typeof requestData !== "object" ||
+        Array.isArray(requestData)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid request data."
+      });
+    }
+
+    const requests = await readFileData(GROCERY_FILE);
+
+    const newRequest = {
+      ...requestData,
+      requestId: crypto.randomUUID(),
+      status: "Pending",
+      submittedAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+
+    requests.push(newRequest);
+
+    await writeFileData(GROCERY_FILE, requests);
+
+    res.status(201).json({
+      success: true,
+      message: "Grocery Benefit request submitted successfully.",
+      request: newRequest
+    });
+
+  } catch (error) {
+    console.error("Grocery request error:", error);
+
+    res.status(500).json({
+      success: false,
+      message: "Could not submit Grocery Benefit request."
+    });
+  }
+});
+
+// View Grocery Benefit requests
+app.get("/api/grocery-benefit-requests", async (req, res) => {
+  try {
+    const requests = await readFileData(GROCERY_FILE);
+
+    res.json({
+      success: true,
+      requests
+    });
+
+  } catch (error) {
+    console.error("Read grocery requests error:", error);
+
+    res.status(500).json({
+      success: false,
+      message: "Could not read Grocery Benefit requests."
+    });
+  }
+});
+
+// Approve or reject a Grocery Benefit request
+app.patch("/api/grocery-benefit-requests/:requestId", async (req, res) => {
+  try {
+    const { status, amount } = req.body;
+
+    if (!["Approved", "Rejected"].includes(status)) {
+      return res.status(400).json({
+        success: false,
+        message: "Status must be Approved or Rejected."
+      });
+    }
+
+    let approvedAmount = null;
+
+    if (status === "Approved") {
+      approvedAmount = Number(amount);
+
+      if (!Number.isFinite(approvedAmount) || approvedAmount <= 0) {
+        return res.status(400).json({
+          success: false,
+          message: "A valid approved amount greater than zero is required."
+        });
+      }
+    }
+
+    const requests = await readFileData(GROCERY_FILE);
+
+    const requestIndex = requests.findIndex(
+      request => request.requestId === req.params.requestId
+    );
+
+    if (requestIndex === -1) {
+      return res.status(404).json({
+        success: false,
+        message: "Grocery Benefit request not found."
+      });
+    }
+
+    const now = new Date().toISOString();
+
+    requests[requestIndex] = {
+      ...requests[requestIndex],
+      status,
+      approvedAmount,
+      approvedAt: status === "Approved" ? now : null,
+      updatedAt: now
+    };
+
+    await writeFileData(GROCERY_FILE, requests);
+
+    res.json({
+      success: true,
+      message: `Grocery Benefit request ${status.toLowerCase()}.`,
+      request: requests[requestIndex]
+    });
+
+  } catch (error) {
+    console.error("Update grocery request error:", error);
+
+    res.status(500).json({
+      success: false,
+      message: "Could not update Grocery Benefit request."
     });
   }
 });

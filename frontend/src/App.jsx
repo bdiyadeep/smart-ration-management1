@@ -25,7 +25,7 @@ const translations = {
 
   Kannada: {
     Dashboard: "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
-    "Beneficiary Search": "ಫಲಾನುಭವಿ ಹುಡುಕಾಟ",
+    "Customer Search": "ಗ್ರಾಹಕರ ಹುಡುಕಾಟ",
     Authentication: "ದೃಢೀಕರಣ",
     Entitlement: "ಪಡಿತರ ಹಕ್ಕು",
     "Ration Distribution": "ಪಡಿತರ ವಿತರಣೆ",
@@ -35,19 +35,19 @@ const translations = {
     Settings: "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
     "Shopkeeper Panel": "ಅಂಗಡಿ ಮಾಲೀಕರ ವಿಭಾಗ",
     "Smart Ration Management System": "ಸ್ಮಾರ್ಟ್ ಪಡಿತರ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆ",
-    "Total Beneficiaries": "ಒಟ್ಟು ಫಲಾನುಭವಿಗಳು",
+    "Total Customers": "ಒಟ್ಟು ಗ್ರಾಹಕರು",
     Connection: "ಸಂಪರ್ಕ",
     Online: "ಆನ್‌ಲೈನ್",
     Offline: "ಆಫ್‌ಲೈನ್",
-    "Search Beneficiary": "ಫಲಾನುಭವಿಯನ್ನು ಹುಡುಕಿ",
+    "Search Customer": "ಗ್ರಾಹಕರನ್ನು ಹುಡುಕಿ",
     "Ration Card Number": "ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ",
     Search: "ಹುಡುಕಿ",
-    "Beneficiary Details": "ಫಲಾನುಭವಿಯ ವಿವರಗಳು",
+    "Customer Details": "ಗ್ರಾಹಕರ ವಿವರಗಳು",
     Name: "ಹೆಸರು",
     Family: "ಕುಟುಂಬ",
     Village: "ಗ್ರಾಮ",
-    Beneficiary: "ಫಲಾನುಭವಿ",
-    "Beneficiary Authentication": "ಫಲಾನುಭವಿ ದೃಢೀಕರಣ",
+    Customer: "ಗ್ರಾಹಕ",
+    "Customer Authentication": "ಗ್ರಾಹಕ ದೃಢೀಕರಣ",
     "Monthly Entitlement": "ಮಾಸಿಕ ಪಡಿತರ ಹಕ್ಕು",
     "Rice Entitlement": "ಅಕ್ಕಿ ಪಡಿತರ",
     "Wheat Entitlement": "ಗೋಧಿ ಪಡಿತರ",
@@ -71,13 +71,13 @@ const translations = {
     "Saved in this browser": "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ",
     "Awaiting server sync": "ಸರ್ವರ್ ಸಿಂಕ್‌ಗಾಗಿ ಕಾಯುತ್ತಿದೆ",
     "Live browser connection status": "ಲೈವ್ ಬ್ರೌಸರ್ ಸಂಪರ್ಕ ಸ್ಥಿತಿ",
-    "Demo beneficiary card": "ಡೆಮೊ ಫಲಾನುಭವಿ ಕಾರ್ಡ್",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "ಫಲಾನುಭವಿಗಳನ್ನು ಹುಡುಕಿ, ಗುರುತನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ಹಕ್ಕನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ವಿತರಿಸಿ ಮತ್ತು ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
-    "Beneficiary found successfully.": "ಫಲಾನುಭವಿ ಯಶಸ್ವಿಯಾಗಿ ಕಂಡುಬಂದಿದ್ದಾರೆ.",
-    "Beneficiary not found. Try demo card RC1001.": "ಫಲಾನುಭವಿ ಕಂಡುಬಂದಿಲ್ಲ. RC1001 ಡೆಮೊ ಕಾರ್ಡ್ ಪ್ರಯತ್ನಿಸಿ.",
-    "Search for a beneficiary first.": "ಮೊದಲು ಫಲಾನುಭವಿಯನ್ನು ಹುಡುಕಿ.",
-    "Please authenticate the beneficiary first.": "ಮೊದಲು ಫಲಾನುಭವಿಯನ್ನು ದೃಢೀಕರಿಸಿ.",
+    "Demo customer card": "ಡೆಮೊ ಗ್ರಾಹಕ ಕಾರ್ಡ್",
+    "Search customers, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "ಗ್ರಾಹಕಗಳನ್ನು ಹುಡುಕಿ, ಗುರುತನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ಹಕ್ಕನ್ನು ಪರಿಶೀಲಿಸಿ, ಪಡಿತರ ವಿತರಿಸಿ ಮತ್ತು ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
+    "Customer found successfully.": "ಗ್ರಾಹಕ ಯಶಸ್ವಿಯಾಗಿ ಕಂಡುಬಂದಿದ್ದಾರೆ.",
+    "Customer not found. Try demo card RC1001.": "ಗ್ರಾಹಕ ಕಂಡುಬಂದಿಲ್ಲ. RC1001 ಡೆಮೊ ಕಾರ್ಡ್ ಪ್ರಯತ್ನಿಸಿ.",
+    "Search for a customer first.": "ಮೊದಲು ಗ್ರಾಹಕರನ್ನು ಹುಡುಕಿ.",
+    "Please authenticate the customer first.": "ಮೊದಲು ಗ್ರಾಹಕಯನ್ನು ದೃಢೀಕರಿಸಿ.",
     "No transactions available yet.": "ಇನ್ನೂ ಯಾವುದೇ ವಹಿವಾಟುಗಳಿಲ್ಲ.",
     "Sync completed.": "ಸಿಂಕ್ ಪೂರ್ಣಗೊಂಡಿದೆ.",
     "Loading saved transactions...": "ಉಳಿಸಿದ ವಹಿವಾಟುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
@@ -105,332 +105,26 @@ const translations = {
     "Storage": "ಸಂಗ್ರಹಣೆ",
     "Shopkeeper": "ಅಂಗಡಿ ಮಾಲೀಕ",
     "Demo Shopkeeper": "ಡೆಮೊ ಅಂಗಡಿ ಮಾಲೀಕ",
-  },
-
-  Telugu: {
-    Dashboard: "డాష్‌బోర్డ్",
-    "Beneficiary Search": "లబ్ధిదారుని శోధన",
-    Authentication: "ధృవీకరణ",
-    Entitlement: "రేషన్ అర్హత",
-    "Ration Distribution": "రేషన్ పంపిణీ",
-    Transactions: "లావాదేవీలు",
-    "Pending Transactions": "పెండింగ్ లావాదేవీలు",
-    Stock: "స్టాక్",
-    Settings: "సెట్టింగులు",
-    "Shopkeeper Panel": "దుకాణదారు ప్యానెల్",
-    "Smart Ration Management System": "స్మార్ట్ రేషన్ నిర్వహణ వ్యవస్థ",
-    "Total Beneficiaries": "మొత్తం లబ్ధిదారులు",
-    Connection: "కనెక్షన్",
-    Online: "ఆన్‌లైన్",
-    Offline: "ఆఫ్‌లైన్",
-    "Search Beneficiary": "లబ్ధిదారుని వెతకండి",
-    "Ration Card Number": "రేషన్ కార్డు నంబర్",
-    Search: "శోధించండి",
-    "Beneficiary Details": "లబ్ధిదారుని వివరాలు",
-    Name: "పేరు",
-    Family: "కుటుంబం",
-    Village: "గ్రామం",
-    Beneficiary: "లబ్ధిదారు",
-    "Beneficiary Authentication": "లబ్ధిదారు ధృవీకరణ",
-    "Monthly Entitlement": "నెలవారీ రేషన్ అర్హత",
-    "Rice Entitlement": "బియ్యం అర్హత",
-    "Wheat Entitlement": "గోధుమ అర్హత",
-    "Rice Quantity (kg)": "బియ్యం పరిమాణం (కిలోలు)",
-    "Wheat Quantity (kg)": "గోధుమ పరిమాణం (కిలోలు)",
-    "Save Distribution": "పంపిణీని సేవ్ చేయండి",
-    "Transaction History": "లావాదేవీల చరిత్ర",
-    "Transaction ID": "లావాదేవీ ID",
-    "Card Number": "కార్డు నంబర్",
-    Status: "స్థితి",
-    Date: "తేదీ",
-    "Sync Now": "ఇప్పుడే సింక్ చేయండి",
-    "Syncing...": "సింక్ అవుతోంది...",
-    Synced: "సింక్ అయింది",
-    "Pending Offline": "ఆఫ్‌లైన్ పెండింగ్",
-    "Pending Sync": "సింక్ పెండింగ్",
-    "Shop Stock": "దుకాణం స్టాక్",
-    Language: "భాష",
-    "Welcome, Shopkeeper!": "స్వాగతం, దుకాణదారుడా!",
-    "Demo record": "డెమో రికార్డు",
-    "Saved in this browser": "ఈ బ్రౌజర్‌లో సేవ్ చేయబడింది",
-    "Awaiting server sync": "సర్వర్ సింక్ కోసం వేచి ఉంది",
-    "Live browser connection status": "ప్రత్యక్ష బ్రౌజర్ కనెక్షన్ స్థితి",
-    "Demo beneficiary card": "డెమో లబ్ధిదారు కార్డు",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "లబ్ధిదారులను వెతకండి, గుర్తింపును ధృవీకరించండి, రేషన్ అర్హతను తనిఖీ చేయండి, రేషన్ పంపిణీ చేయండి మరియు సేవ్ చేసిన లావాదేవీలను చూడండి.",
-    "Beneficiary found successfully.": "లబ్ధిదారు విజయవంతంగా కనుగొనబడ్డారు.",
-    "Beneficiary not found. Try demo card RC1001.": "లబ్ధిదారు కనబడలేదు. RC1001 డెమో కార్డును ప్రయత్నించండి.",
-    "Search for a beneficiary first.": "ముందుగా లబ్ధిదారుని వెతకండి.",
-    "Please authenticate the beneficiary first.": "ముందుగా లబ్ధిదారుని ధృవీకరించండి.",
-    "No transactions available yet.": "ఇంకా లావాదేవీలు లేవు.",
-    "Sync completed.": "సింక్ పూర్తయింది.",
-    "Loading saved transactions...": "సేవ్ చేసిన లావాదేవీలు లోడ్ అవుతున్నాయి...",
-    "Pending count": "పెండింగ్ సంఖ్య",
-    "Authentication": "ధృవీకరణ",
-    Verified: "ధృవీకరించబడింది",
-    "Not verified": "ధృవీకరించబడలేదు",
-    "Rice (kg)": "బియ్యం (కిలోలు)",
-    "Wheat (kg)": "గోధుమ (కిలోలు)",
-    "No receipt available": "రసీదు అందుబాటులో లేదు",
-    "Ration Distribution Receipt": "రేషన్ పంపిణీ రసీదు",
-    "Ration Card": "రేషన్ కార్డు",
-    "Thank you!": "ధన్యవాదాలు!",
-    "Print Receipt": "రసీదు ముద్రించండి",
-    "Back to Dashboard": "డాష్‌బోర్డ్‌కు తిరిగి వెళ్లండి",
-    "You are offline. Transactions remain saved on this device.":
-      "మీరు ఆఫ్‌లైన్‌లో ఉన్నారు. లావాదేవీలు ఈ పరికరంలో సేవ్ చేయబడతాయి.",
-    "There are no pending transactions to sync.": "సింక్ చేయడానికి పెండింగ్ లావాదేవీలు లేవు.",
-    "Saved locally. Starting server synchronization...": "స్థానికంగా సేవ్ చేయబడింది. సర్వర్ సింక్ ప్రారంభమవుతోంది...",
-    "Saved safely on this device while offline.": "ఆఫ్‌లైన్‌లో ఉన్నప్పుడు ఈ పరికరంలో సురక్షితంగా సేవ్ చేయబడింది.",
-    "Insufficient stock available!": "తగినంత స్టాక్ అందుబాటులో లేదు!",
-    Storage: "నిల్వ",
-    Shopkeeper: "దుకాణదారు",
-    "Demo Shopkeeper": "డెమో దుకాణదారు",
-  },
-
-  Tamil: {
-    Dashboard: "டாஷ்போர்டு",
-    "Beneficiary Search": "பயனாளி தேடல்",
-    Authentication: "அங்கீகாரம்",
-    Entitlement: "ரேஷன் உரிமை",
-    "Ration Distribution": "ரேஷன் விநியோகம்",
-    Transactions: "பரிவர்த்தனைகள்",
-    "Pending Transactions": "நிலுவை பரிவர்த்தனைகள்",
-    Stock: "இருப்பு",
-    Settings: "அமைப்புகள்",
-    "Shopkeeper Panel": "கடைக்காரர் பகுதி",
-    "Smart Ration Management System": "ஸ்மார்ட் ரேஷன் மேலாண்மை அமைப்பு",
-    "Total Beneficiaries": "மொத்த பயனாளிகள்",
-    Connection: "இணைப்பு",
-    Online: "ஆன்லைன்",
-    Offline: "ஆஃப்லைன்",
-    "Search Beneficiary": "பயனாளியைத் தேடு",
-    "Ration Card Number": "ரேஷன் அட்டை எண்",
-    Search: "தேடு",
-    "Beneficiary Details": "பயனாளர் விவரங்கள்",
-    Name: "பெயர்",
-    Family: "குடும்பம்",
-    Village: "கிராமம்",
-    Beneficiary: "பயனாளர்",
-    "Beneficiary Authentication": "பயனாளர் அங்கீகாரம்",
-    "Monthly Entitlement": "மாதாந்திர ரேஷன் உரிமை",
-    "Rice Entitlement": "அரிசி உரிமை",
-    "Wheat Entitlement": "கோதுமை உரிமை",
-    "Rice Quantity (kg)": "அரிசி அளவு (கிலோ)",
-    "Wheat Quantity (kg)": "கோதுமை அளவு (கிலோ)",
-    "Save Distribution": "விநியோகத்தைச் சேமி",
-    "Transaction History": "பரிவர்த்தனை வரலாறு",
-    "Transaction ID": "பரிவர்த்தனை ID",
-    "Card Number": "அட்டை எண்",
-    Status: "நிலை",
-    Date: "தேதி",
-    "Sync Now": "இப்போது ஒத்திசை",
-    "Syncing...": "ஒத்திசைக்கிறது...",
-    Synced: "ஒத்திசைக்கப்பட்டது",
-    "Pending Offline": "ஆஃப்லைனில் நிலுவை",
-    "Pending Sync": "ஒத்திசைவு நிலுவை",
-    "Shop Stock": "கடை இருப்பு",
-    Language: "மொழி",
-    "Welcome, Shopkeeper!": "வரவேற்கிறோம், கடைக்காரரே!",
-    "Demo record": "செயல்விளக்க பதிவு",
-    "Saved in this browser": "இந்த உலாவியில் சேமிக்கப்பட்டது",
-    "Awaiting server sync": "சேவையக ஒத்திசைவுக்காக காத்திருக்கிறது",
-    "Live browser connection status": "நேரடி உலாவி இணைப்பு நிலை",
-    "Demo beneficiary card": "செயல்விளக்க பயனாளர் அட்டை",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "பயனாளிகளைத் தேடுங்கள், அடையாளத்தை சரிபார்க்கவும், ரேஷன் உரிமையைச் சரிபார்க்கவும், ரேஷனை விநியோகிக்கவும், சேமிக்கப்பட்ட பரிவர்த்தனைகளைப் பார்க்கவும்.",
-    "Beneficiary found successfully.": "பயனாளர் வெற்றிகரமாகக் கண்டறியப்பட்டார்.",
-    "Beneficiary not found. Try demo card RC1001.": "பயனாளர் கிடைக்கவில்லை. RC1001 டெமோ அட்டையை முயற்சிக்கவும்.",
-    "Search for a beneficiary first.": "முதலில் பயனாளியைத் தேடுங்கள்.",
-    "Please authenticate the beneficiary first.": "முதலில் பயனாளியை அங்கீகரிக்கவும்.",
-    "No transactions available yet.": "இன்னும் பரிவர்த்தனைகள் இல்லை.",
-    "Sync completed.": "ஒத்திசைவு முடிந்தது.",
-    "Loading saved transactions...": "சேமிக்கப்பட்ட பரிவர்த்தனைகள் ஏற்றப்படுகின்றன...",
-    "Pending count": "நிலுவை எண்ணிக்கை",
-    Verified: "சரிபார்க்கப்பட்டது",
-    "Not verified": "சரிபார்க்கப்படவில்லை",
-    "Rice (kg)": "அரிசி (கிலோ)",
-    "Wheat (kg)": "கோதுமை (கிலோ)",
-    "No receipt available": "ரசீது கிடைக்கவில்லை",
-    "Ration Distribution Receipt": "ரேஷன் விநியோக ரசீது",
-    "Ration Card": "ரேஷன் அட்டை",
-    "Thank you!": "நன்றி!",
-    "Print Receipt": "ரசீதை அச்சிடு",
-    "Back to Dashboard": "டாஷ்போர்டுக்குத் திரும்பு",
-    "You are offline. Transactions remain saved on this device.":
-      "நீங்கள் ஆஃப்லைனில் உள்ளீர்கள். பரிவர்த்தனைகள் இந்தச் சாதனத்தில் சேமிக்கப்படும்.",
-    "There are no pending transactions to sync.": "ஒத்திசைக்க நிலுவையில் உள்ள பரிவர்த்தனைகள் இல்லை.",
-    "Saved locally. Starting server synchronization...": "உள்ளூரில் சேமிக்கப்பட்டது. சேவையக ஒத்திசைவு தொடங்குகிறது...",
-    "Saved safely on this device while offline.": "ஆஃப்லைனில் இந்தச் சாதனத்தில் பாதுகாப்பாகச் சேமிக்கப்பட்டது.",
-    "Insufficient stock available!": "போதுமான இருப்பு இல்லை!",
-    Storage: "சேமிப்பு",
-    Shopkeeper: "கடைக்காரர்",
-    "Demo Shopkeeper": "டெமோ கடைக்காரர்",
-  },
-
-  Malayalam: {
-    Dashboard: "ഡാഷ്ബോർഡ്",
-    "Beneficiary Search": "ഗുണഭോക്താവിനെ തിരയുക",
-    Authentication: "സ്ഥിരീകരണം",
-    Entitlement: "റേഷൻ വിഹിതം",
-    "Ration Distribution": "റേഷൻ വിതരണം",
-    Transactions: "ഇടപാടുകൾ",
-    "Pending Transactions": "തീർപ്പാക്കാത്ത ഇടപാടുകൾ",
-    Stock: "സ്റ്റോക്ക്",
-    Settings: "ക്രമീകരണങ്ങൾ",
-    "Shopkeeper Panel": "കടയുടമ പാനൽ",
-    "Smart Ration Management System": "സ്മാർട്ട് റേഷൻ മാനേജ്മെന്റ് സിസ്റ്റം",
-    "Total Beneficiaries": "ആകെ ഗുണഭോക്താക്കൾ",
-    Connection: "കണക്ഷൻ",
-    Online: "ഓൺലൈൻ",
-    Offline: "ഓഫ്‌ലൈൻ",
-    "Search Beneficiary": "ഗുണഭോക്താവിനെ തിരയുക",
-    "Ration Card Number": "റേഷൻ കാർഡ് നമ്പർ",
-    Search: "തിരയുക",
-    "Beneficiary Details": "ഗുണഭോക്താവിന്റെ വിവരങ്ങൾ",
-    Name: "പേര്",
-    Family: "കുടുംബം",
-    Village: "ഗ്രാമം",
-    Beneficiary: "ഗുണഭോക്താവ്",
-    "Beneficiary Authentication": "ഗുണഭോക്തൃ സ്ഥിരീകരണം",
-    "Monthly Entitlement": "പ്രതിമാസ റേഷൻ വിഹിതം",
-    "Rice Entitlement": "അരി വിഹിതം",
-    "Wheat Entitlement": "ഗോതമ്പ് വിഹിതം",
-    "Rice Quantity (kg)": "അരിയുടെ അളവ് (കിലോ)",
-    "Wheat Quantity (kg)": "ഗോതമ്പിന്റെ അളവ് (കിലോ)",
-    "Save Distribution": "വിതരണം സംരക്ഷിക്കുക",
-    "Transaction History": "ഇടപാട് ചരിത്രം",
-    "Transaction ID": "ഇടപാട് ID",
-    "Card Number": "കാർഡ് നമ്പർ",
-    Status: "നില",
-    Date: "തീയതി",
-    "Sync Now": "ഇപ്പോൾ സമന്വയിപ്പിക്കുക",
-    "Syncing...": "സമന്വയിപ്പിക്കുന്നു...",
-    Synced: "സമന്വയിപ്പിച്ചു",
-    "Pending Offline": "ഓഫ്‌ലൈനിൽ ബാക്കി",
-    "Pending Sync": "സമന്വയം ബാക്കി",
-    "Shop Stock": "കടയിലെ സ്റ്റോക്ക്",
-    Language: "ഭാഷ",
-    "Welcome, Shopkeeper!": "സ്വാഗതം, കടയുടമയേ!",
-    "Demo record": "ഡെമോ രേഖ",
-    "Saved in this browser": "ഈ ബ്രൗസറിൽ സംരക്ഷിച്ചു",
-    "Awaiting server sync": "സെർവർ സിങ്കിനായി കാത്തിരിക്കുന്നു",
-    "Live browser connection status": "തത്സമയ ബ്രൗസർ കണക്ഷൻ നില",
-    "Demo beneficiary card": "ഡെമോ ഗുണഭോക്തൃ കാർഡ്",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "ഗുണഭോക്താക്കളെ തിരയുക, അടയാളം പരിശോധിക്കുക, റേഷൻ വിഹിതം പരിശോധിക്കുക, റേഷൻ വിതരണം ചെയ്യുക, സംരക്ഷിച്ച ഇടപാടുകൾ കാണുക.",
-    "Beneficiary found successfully.": "ഗുണഭോക്താവിനെ വിജയകരമായി കണ്ടെത്തി.",
-    "Beneficiary not found. Try demo card RC1001.": "ഗുണഭോക്താവിനെ കണ്ടെത്തിയില്ല. RC1001 ഡെമോ കാർഡ് ശ്രമിക്കുക.",
-    "Search for a beneficiary first.": "ആദ്യം ഗുണഭോക്താവിനെ തിരയുക.",
-    "Please authenticate the beneficiary first.": "ആദ്യം ഗുണഭോക്താവിനെ സ്ഥിരീകരിക്കുക.",
-    "No transactions available yet.": "ഇതുവരെ ഇടപാടുകളൊന്നുമില്ല.",
-    "Sync completed.": "സമന്വയം പൂർത്തിയായി.",
-    "Loading saved transactions...": "സംരക്ഷിച്ച ഇടപാടുകൾ ലോഡ് ചെയ്യുന്നു...",
-    "Pending count": "ബാക്കി ഇടപാടുകളുടെ എണ്ണം",
-    Verified: "പരിശോധിച്ചു",
-    "Not verified": "പരിശോധിച്ചിട്ടില്ല",
-    "Rice (kg)": "അരി (കിലോ)",
-    "Wheat (kg)": "ഗോതമ്പ് (കിലോ)",
-    "No receipt available": "രസീത് ലഭ്യമല്ല",
-    "Ration Distribution Receipt": "റേഷൻ വിതരണ രസീത്",
-    "Ration Card": "റേഷൻ കാർഡ്",
-    "Thank you!": "നന്ദി!",
-    "Print Receipt": "രസീത് അച്ചടിക്കുക",
-    "Back to Dashboard": "ഡാഷ്ബോർഡിലേക്ക് മടങ്ങുക",
-    "You are offline. Transactions remain saved on this device.":
-      "നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്. ഇടപാടുകൾ ഈ ഉപകരണത്തിൽ സംരക്ഷിക്കപ്പെടും.",
-    "There are no pending transactions to sync.": "സമന്വയിപ്പിക്കാൻ ബാക്കി ഇടപാടുകളില്ല.",
-    "Saved locally. Starting server synchronization...": "പ്രാദേശികമായി സംരക്ഷിച്ചു. സെർവർ സമന്വയം ആരംഭിക്കുന്നു...",
-    "Saved safely on this device while offline.": "ഓഫ്‌ലൈനിലായിരിക്കുമ്പോൾ ഈ ഉപകരണത്തിൽ സുരക്ഷിതമായി സംരക്ഷിച്ചു.",
-    "Insufficient stock available!": "ആവശ്യത്തിന് സ്റ്റോക്ക് ലഭ്യമല്ല!",
-    Storage: "സംഭരണം",
-    Shopkeeper: "കടയുടമ",
-    "Demo Shopkeeper": "ഡെമോ കടയുടമ",
-  },
-
-  Marathi: {
-    Dashboard: "डॅशबोर्ड",
-    "Beneficiary Search": "लाभार्थी शोध",
-    Authentication: "प्रमाणीकरण",
-    Entitlement: "रेशन पात्रता",
-    "Ration Distribution": "रेशन वितरण",
-    Transactions: "व्यवहार",
-    "Pending Transactions": "प्रलंबित व्यवहार",
-    Stock: "साठा",
-    Settings: "सेटिंग्ज",
-    "Shopkeeper Panel": "दुकानदार पॅनेल",
-    "Smart Ration Management System": "स्मार्ट रेशन व्यवस्थापन प्रणाली",
-    "Total Beneficiaries": "एकूण लाभार्थी",
-    Connection: "कनेक्शन",
-    Online: "ऑनलाइन",
-    Offline: "ऑफलाइन",
-    "Search Beneficiary": "लाभार्थी शोधा",
-    "Ration Card Number": "रेशन कार्ड क्रमांक",
-    Search: "शोधा",
-    "Beneficiary Details": "लाभार्थी तपशील",
-    Name: "नाव",
-    Family: "कुटुंब",
-    Village: "गाव",
-    Beneficiary: "लाभार्थी",
-    "Beneficiary Authentication": "लाभार्थी प्रमाणीकरण",
-    "Monthly Entitlement": "मासिक रेशन पात्रता",
-    "Rice Entitlement": "तांदळाची पात्रता",
-    "Wheat Entitlement": "गव्हाची पात्रता",
-    "Rice Quantity (kg)": "तांदळाचे प्रमाण (किलो)",
-    "Wheat Quantity (kg)": "गव्हाचे प्रमाण (किलो)",
-    "Save Distribution": "वितरण जतन करा",
-    "Transaction History": "व्यवहार इतिहास",
-    "Transaction ID": "व्यवहार ID",
-    "Card Number": "कार्ड क्रमांक",
-    Status: "स्थिती",
-    Date: "तारीख",
-    "Sync Now": "आता सिंक करा",
-    "Syncing...": "सिंक होत आहे...",
-    Synced: "सिंक झाले",
-    "Pending Offline": "ऑफलाइन प्रलंबित",
-    "Pending Sync": "सिंक प्रलंबित",
-    "Shop Stock": "दुकानाचा साठा",
-    Language: "भाषा",
-    "Welcome, Shopkeeper!": "स्वागत आहे, दुकानदार!",
-    "Demo record": "डेमो नोंद",
-    "Saved in this browser": "या ब्राउझरमध्ये जतन केले",
-    "Awaiting server sync": "सर्व्हर सिंकची प्रतीक्षा आहे",
-    "Live browser connection status": "थेट ब्राउझर कनेक्शन स्थिती",
-    "Demo beneficiary card": "डेमो लाभार्थी कार्ड",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "लाभार्थी शोधा, ओळख सत्यापित करा, रेशन पात्रता तपासा, रेशन वितरित करा आणि जतन केलेले व्यवहार पहा.",
-    "Beneficiary found successfully.": "लाभार्थी यशस्वीरित्या सापडला.",
-    "Beneficiary not found. Try demo card RC1001.": "लाभार्थी सापडला नाही. RC1001 डेमो कार्ड वापरून पहा.",
-    "Search for a beneficiary first.": "प्रथम लाभार्थी शोधा.",
-    "Please authenticate the beneficiary first.": "प्रथम लाभार्थ्याचे प्रमाणीकरण करा.",
-    "No transactions available yet.": "अद्याप कोणतेही व्यवहार उपलब्ध नाहीत.",
-    "Sync completed.": "सिंक पूर्ण झाले.",
-    "Loading saved transactions...": "जतन केलेले व्यवहार लोड होत आहेत...",
-    "Pending count": "प्रलंबित संख्या",
-    Verified: "सत्यापित",
-    "Not verified": "सत्यापित नाही",
-    "Rice (kg)": "तांदूळ (किलो)",
-    "Wheat (kg)": "गहू (किलो)",
-    "No receipt available": "पावती उपलब्ध नाही",
-    "Ration Distribution Receipt": "रेशन वितरण पावती",
-    "Ration Card": "रेशन कार्ड",
-    "Thank you!": "धन्यवाद!",
-    "Print Receipt": "पावती प्रिंट करा",
-    "Back to Dashboard": "डॅशबोर्डवर परत जा",
-    "You are offline. Transactions remain saved on this device.":
-      "तुम्ही ऑफलाइन आहात. व्यवहार या डिव्हाइसवर जतन राहतील.",
-    "There are no pending transactions to sync.": "सिंक करण्यासाठी प्रलंबित व्यवहार नाहीत.",
-    "Saved locally. Starting server synchronization...": "स्थानिकरित्या जतन केले. सर्व्हर सिंक सुरू होत आहे...",
-    "Saved safely on this device while offline.": "ऑफलाइन असताना या डिव्हाइसवर सुरक्षितपणे जतन केले.",
-    "Insufficient stock available!": "पुरेसा साठा उपलब्ध नाही!",
-    Storage: "संचयन",
-    Shopkeeper: "दुकानदार",
-    "Demo Shopkeeper": "डेमो दुकानदार",
+    "Government Rice History": "ಸರ್ಕಾರಿ ಅಕ್ಕಿ ಇತಿಹಾಸ",
+    "Government Grocery Scheme Benefits": "ಸರ್ಕಾರಿ ಕಿರಾಣಿ ಯೋಜನೆಯ ಪ್ರಯೋಜನಗಳು",
+    "Government Rice Supply": "ಸರ್ಕಾರದಿಂದ ಬಂದ ಅಕ್ಕಿ",
+    "Rice Received (kg)": "ಪಡೆದ ಅಕ್ಕಿ (ಕೆಜಿ)",
+    "Rice Distributed (kg)": "ವಿತರಿಸಿದ ಅಕ್ಕಿ (ಕೆಜಿ)",
+    "Remaining Rice (kg)": "ಉಳಿದ ಅಕ್ಕಿ (ಕೆಜಿ)",
+    "Record Government Supply": "ಸರ್ಕಾರಿ ಪೂರೈಕೆಯನ್ನು ದಾಖಲಿಸಿ",
+    "Supply History": "ಪೂರೈಕೆ ಇತಿಹಾಸ",
+    "Received from Government": "ಸರ್ಕಾರದಿಂದ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+    "Report Suspicious Customer": "ಸಂದೇಹಾಸ್ಪದ ಗ್ರಾಹಕರನ್ನು ವರದಿ ಮಾಡಿ",
+    "Security Alerts": "ಭದ್ರತಾ ಎಚ್ಚರಿಕೆಗಳು",
+    "No security alerts.": "ಯಾವುದೇ ಭದ್ರತಾ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ.",
+    "This customer has been reported for verification. Please verify with authorized records.":
+      "ಈ ಗ್ರಾಹಕರನ್ನು ಪರಿಶೀಲನೆಗಾಗಿ ವರದಿ ಮಾಡಲಾಗಿದೆ. ಅಧಿಕೃತ ದಾಖಲೆಗಳೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+    "Area alert preview (this device only)": "ಪ್ರದೇಶದ ಎಚ್ಚರಿಕೆ ಪೂರ್ವವೀಕ್ಷಣೆ (ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ)",
   },
 
   Hindi: {
     Dashboard: "डैशबोर्ड",
-    "Beneficiary Search": "लाभार्थी खोज",
+    "Customer Search": "ग्राहक खोज",
     Authentication: "प्रमाणीकरण",
     Entitlement: "राशन पात्रता",
     "Ration Distribution": "राशन वितरण",
@@ -440,19 +134,19 @@ const translations = {
     Settings: "सेटिंग्स",
     "Shopkeeper Panel": "दुकानदार पैनल",
     "Smart Ration Management System": "स्मार्ट राशन प्रबंधन प्रणाली",
-    "Total Beneficiaries": "कुल लाभार्थी",
+    "Total Customers": "कुल ग्राहक",
     Connection: "कनेक्शन",
     Online: "ऑनलाइन",
     Offline: "ऑफलाइन",
-    "Search Beneficiary": "लाभार्थी खोजें",
+    "Search Customer": "ग्राहक खोजें",
     "Ration Card Number": "राशन कार्ड नंबर",
     Search: "खोजें",
-    "Beneficiary Details": "लाभार्थी विवरण",
+    "Customer Details": "ग्राहक विवरण",
     Name: "नाम",
     Family: "परिवार",
     Village: "गाँव",
-    Beneficiary: "लाभार्थी",
-    "Beneficiary Authentication": "लाभार्थी प्रमाणीकरण",
+    Customer: "ग्राहक",
+    "Customer Authentication": "ग्राहक प्रमाणीकरण",
     "Monthly Entitlement": "मासिक राशन पात्रता",
     "Rice Entitlement": "चावल पात्रता",
     "Wheat Entitlement": "गेहूँ पात्रता",
@@ -476,13 +170,13 @@ const translations = {
     "Saved in this browser": "इस ब्राउज़र में सहेजा गया",
     "Awaiting server sync": "सर्वर सिंक की प्रतीक्षा है",
     "Live browser connection status": "लाइव ब्राउज़र कनेक्शन स्थिति",
-    "Demo beneficiary card": "डेमो लाभार्थी कार्ड",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "लाभार्थियों को खोजें, पहचान सत्यापित करें, राशन पात्रता जांचें, राशन वितरित करें और सहेजे गए लेन-देन देखें।",
-    "Beneficiary found successfully.": "लाभार्थी सफलतापूर्वक मिल गया।",
-    "Beneficiary not found. Try demo card RC1001.": "लाभार्थी नहीं मिला। RC1001 डेमो कार्ड आज़माएँ।",
-    "Search for a beneficiary first.": "पहले लाभार्थी खोजें।",
-    "Please authenticate the beneficiary first.": "पहले लाभार्थी का प्रमाणीकरण करें।",
+    "Demo customer card": "डेमो ग्राहक कार्ड",
+    "Search customers, verify identity, check entitlement, distribute ration, and view saved transactions.":
+      "ग्राहकों को खोजें, पहचान सत्यापित करें, राशन पात्रता जांचें, राशन वितरित करें और सहेजे गए लेन-देन देखें।",
+    "Customer found successfully.": "ग्राहक सफलतापूर्वक मिल गया।",
+    "Customer not found. Try demo card RC1001.": "ग्राहक नहीं मिला। RC1001 डेमो कार्ड आज़माएँ।",
+    "Search for a customer first.": "पहले ग्राहक खोजें।",
+    "Please authenticate the customer first.": "पहले ग्राहक का प्रमाणीकरण करें।",
     "No transactions available yet.": "अभी कोई लेन-देन उपलब्ध नहीं है।",
     "Sync completed.": "सिंक पूरा हुआ।",
     "Loading saved transactions...": "सहेजे गए लेन-देन लोड हो रहे हैं...",
@@ -506,259 +200,33 @@ const translations = {
     Storage: "स्टोरेज",
     Shopkeeper: "दुकानदार",
     "Demo Shopkeeper": "डेमो दुकानदार",
+    "Government Rice History": "सरकारी चावल का इतिहास",
+    "Government Grocery Scheme Benefits": "सरकारी किराना योजना के लाभ",
+    "Government Rice Supply": "सरकार से प्राप्त चावल",
+    "Rice Received (kg)": "प्राप्त चावल (किलो)",
+    "Rice Distributed (kg)": "वितरित चावल (किलो)",
+    "Remaining Rice (kg)": "शेष चावल (किलो)",
+    "Record Government Supply": "सरकारी आपूर्ति दर्ज करें",
+    "Supply History": "आपूर्ति इतिहास",
+    "Received from Government": "सरकार से प्राप्त",
+    "Report Suspicious Customer": "संदिग्ध ग्राहक की रिपोर्ट करें",
+    "Security Alerts": "सुरक्षा अलर्ट",
+    "No security alerts.": "कोई सुरक्षा अलर्ट नहीं है।",
+    "This customer has been reported for verification. Please verify with authorized records.":
+      "इस ग्राहक को सत्यापन के लिए रिपोर्ट किया गया है। कृपया अधिकृत रिकॉर्ड से जांचें।",
+    "Area alert preview (this device only)": "क्षेत्र अलर्ट पूर्वावलोकन (केवल इस डिवाइस पर)",
   },
 
-  Bengali: {
-    Dashboard: "ড্যাশবোর্ড",
-    "Beneficiary Search": "উপভোক্তা অনুসন্ধান",
-    Authentication: "যাচাইকরণ",
-    Entitlement: "রেশন প্রাপ্যতা",
-    "Ration Distribution": "রেশন বিতরণ",
-    Transactions: "লেনদেন",
-    "Pending Transactions": "বিচারাধীন লেনদেন",
-    Stock: "স্টক",
-    Settings: "সেটিংস",
-    "Shopkeeper Panel": "দোকানদার প্যানেল",
-    "Smart Ration Management System": "স্মার্ট রেশন ব্যবস্থাপনা সিস্টেম",
-    "Total Beneficiaries": "মোট উপভোক্তা",
-    Connection: "সংযোগ",
-    Online: "অনলাইন",
-    Offline: "অফলাইন",
-    "Search Beneficiary": "উপভোক্তা খুঁজুন",
-    "Ration Card Number": "রেশন কার্ড নম্বর",
-    Search: "খুঁজুন",
-    "Beneficiary Details": "উপভোক্তার বিবরণ",
-    Name: "নাম",
-    Family: "পরিবার",
-    Village: "গ্রাম",
-    Beneficiary: "উপভোক্তা",
-    "Beneficiary Authentication": "উপভোক্তা যাচাইকরণ",
-    "Monthly Entitlement": "মাসিক রেশন প্রাপ্যতা",
-    "Rice Entitlement": "চালের প্রাপ্যতা",
-    "Wheat Entitlement": "গমের প্রাপ্যতা",
-    "Rice Quantity (kg)": "চালের পরিমাণ (কেজি)",
-    "Wheat Quantity (kg)": "গমের পরিমাণ (কেজি)",
-    "Save Distribution": "বিতরণ সংরক্ষণ করুন",
-    "Transaction History": "লেনদেনের ইতিহাস",
-    "Transaction ID": "লেনদেন ID",
-    "Card Number": "কার্ড নম্বর",
-    Status: "অবস্থা",
-    Date: "তারিখ",
-    "Sync Now": "এখন সিঙ্ক করুন",
-    "Syncing...": "সিঙ্ক হচ্ছে...",
-    Synced: "সিঙ্ক হয়েছে",
-    "Pending Offline": "অফলাইনে অপেক্ষমাণ",
-    "Pending Sync": "সিঙ্ক অপেক্ষমাণ",
-    "Shop Stock": "দোকানের স্টক",
-    Language: "ভাষা",
-    "Welcome, Shopkeeper!": "স্বাগতম, দোকানদার!",
-    "Demo record": "ডেমো রেকর্ড",
-    "Saved in this browser": "এই ব্রাউজারে সংরক্ষিত",
-    "Awaiting server sync": "সার্ভার সিঙ্কের অপেক্ষায়",
-    "Live browser connection status": "লাইভ ব্রাউজার সংযোগের অবস্থা",
-    "Demo beneficiary card": "ডেমো উপভোক্তা কার্ড",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "উপভোক্তাদের খুঁজুন, পরিচয় যাচাই করুন, রেশনের অধিকার পরীক্ষা করুন, রেশন বিতরণ করুন এবং সংরক্ষিত লেনদেন দেখুন।",
-    "Beneficiary found successfully.": "উপভোক্তাকে সফলভাবে পাওয়া গেছে।",
-    "Beneficiary not found. Try demo card RC1001.": "উপভোক্তাকে পাওয়া যায়নি। RC1001 ডেমো কার্ড চেষ্টা করুন।",
-    "Search for a beneficiary first.": "প্রথমে উপভোক্তাকে খুঁজুন।",
-    "Please authenticate the beneficiary first.": "প্রথমে উপভোক্তাকে যাচাই করুন।",
-    "No transactions available yet.": "এখনও কোনো লেনদেন নেই।",
-    "Sync completed.": "সিঙ্ক সম্পন্ন হয়েছে।",
-    "Loading saved transactions...": "সংরক্ষিত লেনদেন লোড হচ্ছে...",
-    "Pending count": "অপেক্ষমাণ সংখ্যা",
-    Verified: "যাচাইকৃত",
-    "Not verified": "যাচাই করা হয়নি",
-    "Rice (kg)": "চাল (কেজি)",
-    "Wheat (kg)": "গম (কেজি)",
-    "No receipt available": "কোনো রসিদ নেই",
-    "Ration Distribution Receipt": "রেশন বিতরণের রসিদ",
-    "Ration Card": "রেশন কার্ড",
-    "Thank you!": "ধন্যবাদ!",
-    "Print Receipt": "রসিদ প্রিন্ট করুন",
-    "Back to Dashboard": "ড্যাশবোর্ডে ফিরে যান",
-    "You are offline. Transactions remain saved on this device.":
-      "আপনি অফলাইনে আছেন। লেনদেন এই ডিভাইসে সংরক্ষিত থাকবে।",
-    "There are no pending transactions to sync.": "সিঙ্ক করার জন্য কোনো অপেক্ষমাণ লেনদেন নেই।",
-    "Saved locally. Starting server synchronization...": "স্থানীয়ভাবে সংরক্ষিত। সার্ভার সিঙ্ক শুরু হচ্ছে...",
-    "Saved safely on this device while offline.": "অফলাইনে থাকাকালীন এই ডিভাইসে নিরাপদে সংরক্ষিত হয়েছে।",
-    "Insufficient stock available!": "পর্যাপ্ত স্টক নেই!",
-    Storage: "সংরক্ষণ",
-    Shopkeeper: "দোকানদার",
-    "Demo Shopkeeper": "ডেমো দোকানদার",
-  },
-
-  Gujarati: {
-    Dashboard: "ડેશબોર્ડ",
-    "Beneficiary Search": "લાભાર્થી શોધ",
-    Authentication: "પ્રમાણીકરણ",
-    Entitlement: "રેશન હક",
-    "Ration Distribution": "રેશન વિતરણ",
-    Transactions: "વ્યવહારો",
-    "Pending Transactions": "બાકી વ્યવહારો",
-    Stock: "સ્ટોક",
-    Settings: "સેટિંગ્સ",
-    "Shopkeeper Panel": "દુકાનદાર પેનલ",
-    "Smart Ration Management System": "સ્માર્ટ રેશન મેનેજમેન્ટ સિસ્ટમ",
-    "Total Beneficiaries": "કુલ લાભાર્થીઓ",
-    Connection: "કનેક્શન",
-    Online: "ઓનલાઇન",
-    Offline: "ઓફલાઇન",
-    "Search Beneficiary": "લાભાર્થી શોધો",
-    "Ration Card Number": "રેશન કાર્ડ નંબર",
-    Search: "શોધો",
-    "Beneficiary Details": "લાભાર્થીની વિગતો",
-    Name: "નામ",
-    Family: "કુટુંબ",
-    Village: "ગામ",
-    Beneficiary: "લાભાર્થી",
-    "Beneficiary Authentication": "લાભાર્થીનું પ્રમાણીકરણ",
-    "Monthly Entitlement": "માસિક રેશન હક",
-    "Rice Entitlement": "ચોખાનો હક",
-    "Wheat Entitlement": "ઘઉંનો હક",
-    "Rice Quantity (kg)": "ચોખાનું પ્રમાણ (કિલો)",
-    "Wheat Quantity (kg)": "ઘઉંનું પ્રમાણ (કિલો)",
-    "Save Distribution": "વિતરણ સાચવો",
-    "Transaction History": "વ્યવહાર ઇતિહાસ",
-    "Transaction ID": "વ્યવહાર ID",
-    "Card Number": "કાર્ડ નંબર",
-    Status: "સ્થિતિ",
-    Date: "તારીખ",
-    "Sync Now": "હમણાં સિંક કરો",
-    "Syncing...": "સિંક થઈ રહ્યું છે...",
-    Synced: "સિંક થયું",
-    "Pending Offline": "ઓફલાઇન બાકી",
-    "Pending Sync": "સિંક બાકી",
-    "Shop Stock": "દુકાનનો સ્ટોક",
-    Language: "ભાષા",
-    "Welcome, Shopkeeper!": "સ્વાગત છે, દુકાનદાર!",
-    "Demo record": "ડેમો રેકોર્ડ",
-    "Saved in this browser": "આ બ્રાઉઝરમાં સાચવેલ",
-    "Awaiting server sync": "સર્વર સિંકની રાહ જોઈ રહ્યું છે",
-    "Live browser connection status": "લાઇવ બ્રાઉઝર કનેક્શન સ્થિતિ",
-    "Demo beneficiary card": "ડેમો લાભાર્થી કાર્ડ",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "લાભાર્થીઓ શોધો, ઓળખ ચકાસો, રેશનનો હક તપાસો, રેશન વિતરો અને સાચવેલા વ્યવહારો જુઓ.",
-    "Beneficiary found successfully.": "લાભાર્થી સફળતાપૂર્વક મળ્યો.",
-    "Beneficiary not found. Try demo card RC1001.": "લાભાર્થી મળ્યો નથી. RC1001 ડેમો કાર્ડ અજમાવો.",
-    "Search for a beneficiary first.": "પહેલા લાભાર્થી શોધો.",
-    "Please authenticate the beneficiary first.": "પહેલા લાભાર્થીનું પ્રમાણીકરણ કરો.",
-    "No transactions available yet.": "હજુ સુધી કોઈ વ્યવહાર ઉપલબ્ધ નથી.",
-    "Sync completed.": "સિંક પૂર્ણ થયું.",
-    "Loading saved transactions...": "સાચવેલા વ્યવહારો લોડ થઈ રહ્યા છે...",
-    "Pending count": "બાકી સંખ્યા",
-    Verified: "ચકાસાયેલ",
-    "Not verified": "ચકાસાયેલ નથી",
-    "Rice (kg)": "ચોખા (કિલો)",
-    "Wheat (kg)": "ઘઉં (કિલો)",
-    "No receipt available": "રસીદ ઉપલબ્ધ નથી",
-    "Ration Distribution Receipt": "રેશન વિતરણ રસીદ",
-    "Ration Card": "રેશન કાર્ડ",
-    "Thank you!": "આભાર!",
-    "Print Receipt": "રસીદ પ્રિન્ટ કરો",
-    "Back to Dashboard": "ડેશબોર્ડ પર પાછા જાઓ",
-    "You are offline. Transactions remain saved on this device.":
-      "તમે ઓફલાઇન છો. વ્યવહારો આ ઉપકરણમાં સાચવેલા રહેશે.",
-    "There are no pending transactions to sync.": "સિંક કરવા માટે કોઈ બાકી વ્યવહાર નથી.",
-    "Saved locally. Starting server synchronization...": "સ્થાનિક રીતે સાચવ્યું. સર્વર સિંક શરૂ થઈ રહ્યું છે...",
-    "Saved safely on this device while offline.": "ઓફલાઇન દરમિયાન આ ઉપકરણમાં સુરક્ષિત રીતે સાચવ્યું.",
-    "Insufficient stock available!": "પૂરતો સ્ટોક ઉપલબ્ધ નથી!",
-    Storage: "સંગ્રહ",
-    Shopkeeper: "દુકાનદાર",
-    "Demo Shopkeeper": "ડેમો દુકાનદાર",
-  },
-
-  Urdu: {
-    Dashboard: "ڈیش بورڈ",
-    "Beneficiary Search": "مستفید کی تلاش",
-    Authentication: "تصدیق",
-    Entitlement: "راشن کا حق",
-    "Ration Distribution": "راشن کی تقسیم",
-    Transactions: "لین دین",
-    "Pending Transactions": "زیر التوا لین دین",
-    Stock: "اسٹاک",
-    Settings: "ترتیبات",
-    "Shopkeeper Panel": "دکاندار پینل",
-    "Smart Ration Management System": "اسمارٹ راشن مینجمنٹ سسٹم",
-    "Total Beneficiaries": "کل مستفیدین",
-    Connection: "کنکشن",
-    Online: "آن لائن",
-    Offline: "آف لائن",
-    "Search Beneficiary": "مستفید کو تلاش کریں",
-    "Ration Card Number": "راشن کارڈ نمبر",
-    Search: "تلاش کریں",
-    "Beneficiary Details": "مستفید کی تفصیلات",
-    Name: "نام",
-    Family: "خاندان",
-    Village: "گاؤں",
-    Beneficiary: "مستفید",
-    "Beneficiary Authentication": "مستفید کی تصدیق",
-    "Monthly Entitlement": "ماہانہ راشن کا حق",
-    "Rice Entitlement": "چاول کا حق",
-    "Wheat Entitlement": "گندم کا حق",
-    "Rice Quantity (kg)": "چاول کی مقدار (کلو)",
-    "Wheat Quantity (kg)": "گندم کی مقدار (کلو)",
-    "Save Distribution": "تقسیم محفوظ کریں",
-    "Transaction History": "لین دین کی تاریخ",
-    "Transaction ID": "لین دین ID",
-    "Card Number": "کارڈ نمبر",
-    Status: "حیثیت",
-    Date: "تاریخ",
-    "Sync Now": "ابھی سنک کریں",
-    "Syncing...": "سنک ہو رہا ہے...",
-    Synced: "سنک ہو گیا",
-    "Pending Offline": "آف لائن زیر التوا",
-    "Pending Sync": "سنک زیر التوا",
-    "Shop Stock": "دکان کا اسٹاک",
-    Language: "زبان",
-    "Welcome, Shopkeeper!": "خوش آمدید، دکاندار!",
-    "Demo record": "ڈیمو ریکارڈ",
-    "Saved in this browser": "اس براؤزر میں محفوظ کیا گیا",
-    "Awaiting server sync": "سرور سنک کا انتظار ہے",
-    "Live browser connection status": "براؤزر کنکشن کی موجودہ حالت",
-    "Demo beneficiary card": "ڈیمو مستفید کارڈ",
-    "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions.":
-      "مستفیدین تلاش کریں، شناخت کی تصدیق کریں، راشن کا حق چیک کریں، راشن تقسیم کریں اور محفوظ شدہ لین دین دیکھیں۔",
-    "Beneficiary found successfully.": "مستفید کامیابی سے مل گیا۔",
-    "Beneficiary not found. Try demo card RC1001.": "مستفید نہیں ملا۔ RC1001 ڈیمو کارڈ آزمائیں۔",
-    "Search for a beneficiary first.": "پہلے مستفید کو تلاش کریں۔",
-    "Please authenticate the beneficiary first.": "پہلے مستفید کی تصدیق کریں۔",
-    "No transactions available yet.": "ابھی کوئی لین دین دستیاب نہیں ہے۔",
-    "Sync completed.": "سنک مکمل ہو گیا۔",
-    "Loading saved transactions...": "محفوظ شدہ لین دین لوڈ ہو رہے ہیں...",
-    "Pending count": "زیر التوا تعداد",
-    Verified: "تصدیق شدہ",
-    "Not verified": "تصدیق نہیں ہوئی",
-    "Rice (kg)": "چاول (کلو)",
-    "Wheat (kg)": "گندم (کلو)",
-    "No receipt available": "رسید دستیاب نہیں",
-    "Ration Distribution Receipt": "راشن تقسیم کی رسید",
-    "Ration Card": "راشن کارڈ",
-    "Thank you!": "شکریہ!",
-    "Print Receipt": "رسید پرنٹ کریں",
-    "Back to Dashboard": "ڈیش بورڈ پر واپس جائیں",
-    "You are offline. Transactions remain saved on this device.":
-      "آپ آف لائن ہیں۔ لین دین اس آلے میں محفوظ رہیں گے۔",
-    "There are no pending transactions to sync.": "سنک کرنے کے لیے کوئی زیر التوا لین دین نہیں ہے۔",
-    "Saved locally. Starting server synchronization...": "مقامی طور پر محفوظ کیا گیا۔ سرور سنک شروع ہو رہا ہے...",
-    "Saved safely on this device while offline.": "آف لائن ہونے پر اس آلے میں محفوظ طریقے سے محفوظ کیا گیا۔",
-    "Insufficient stock available!": "کافی اسٹاک دستیاب نہیں ہے!",
-    Storage: "ذخیرہ",
-    Shopkeeper: "دکاندار",
-    "Demo Shopkeeper": "ڈیمو دکاندار",
-  },
-};
-
-const languages = Object.keys(translations);
-
+};const languages = ["English", "Kannada", "Hindi"];
 const menuItems = [
   "Dashboard",
-  "Beneficiary Search",
+  "Government Rice History",
+  "Customer Search",
   "Authentication",
   "Entitlement",
   "Ration Distribution",
   "Complaints & Requests",
-  "Grocery Receipt Generation",
+  "Government Grocery Scheme Benefits",
   "Transactions",
   "Pending Transactions",
   "Stock",
@@ -769,15 +237,15 @@ const styles = {
   app: {
     minHeight: "100vh",
     display: "flex",
-    background: "#FAF8F5",
-    color: "#3D3542",
+    background: "#F3F5F7",
+    color: "#263238",
     fontFamily: "Times New Roman, Georgia, serif",
   },
   sidebar: {
     width: "245px",
     minHeight: "100vh",
-    background: "linear-gradient(180deg, #EDE0EB, #E5D4E5)",
-    color: "#55445A",
+    background: "linear-gradient(180deg, #17191F, #17191F)",
+    color: "#FFFFFF",
     padding: "24px 16px",
     boxSizing: "border-box",
     flexShrink: 0,
@@ -800,7 +268,7 @@ const styles = {
     marginBottom: "7px",
     border: "none",
     borderRadius: "8px",
-    color: "#55445A",
+    color: "#FFFFFF",
     cursor: "pointer",
     fontSize: "14px",
   },
@@ -821,7 +289,7 @@ const styles = {
   heading: {
     margin: 0,
     fontSize: "25px",
-    color: "#59445C",
+    color: "#123B63",
   },
   muted: {
     color: "#718096",
@@ -844,7 +312,7 @@ const styles = {
   statNumber: {
     fontSize: "27px",
     fontWeight: "bold",
-    color: "#A64D79",
+    color: "#1769A8",
     marginTop: "12px",
   },
   label: {
@@ -856,7 +324,7 @@ const styles = {
   input: {
     width: "100%",
     padding: "11px 12px",
-    border: "1px solid #E1D4E1",
+    border: "1px solid #D5DEE8",
     borderRadius: "7px",
     boxSizing: "border-box",
     marginBottom: "15px",
@@ -864,7 +332,7 @@ const styles = {
   },
   button: {
     padding: "11px 17px",
-    background: "#A64D79",
+    background: "#1769A8",
     color: "white",
     border: "none",
     borderRadius: "7px",
@@ -875,9 +343,9 @@ const styles = {
   },
   secondaryButton: {
     padding: "10px 15px",
-    background: "#F3E8F1",
-    color: "#A64D79",
-    border: "1px solid #E1C9DE",
+    background: "#E7F0F8",
+    color: "#1769A8",
+    border: "1px solid #B8D0E5",
     borderRadius: "7px",
     cursor: "pointer",
     fontWeight: "bold",
@@ -895,19 +363,19 @@ const styles = {
   th: {
     textAlign: "left",
     padding: "12px",
-    background: "#F1E7F0",
-    color: "#59445C",
-    borderBottom: "1px solid #E1D4E1",
+    background: "#E3EFF9",
+    color: "#123B63",
+    borderBottom: "1px solid #D5DEE8",
   },
   td: {
     padding: "12px",
-    borderBottom: "1px solid #EEE6ED",
+    borderBottom: "1px solid #D5DEE8",
   },
   message: {
     padding: "12px",
     borderRadius: "7px",
-    background: "#F3E8F1",
-    color: "#875276",
+    background: "#E7F0F8",
+    color: "#23415F",
     marginTop: "14px",
     fontSize: "13px",
   },
@@ -915,7 +383,7 @@ const styles = {
     width: "100%",
     padding: "10px",
     borderRadius: "7px",
-    border: "1px solid #E1D4E1",
+    border: "1px solid #D5DEE8",
     marginBottom: "18px",
   },
 };
@@ -965,9 +433,128 @@ function App() {
   const [searchMessage, setSearchMessage] = useState("");
   const [receipt, setReceipt] = useState(null);
   const [requestSection, setRequestSection] = useState("");
+  const [groceryRequests, setGroceryRequests] = useState([]);
+const [groceryMessage, setGroceryMessage] = useState("");
+const [groceryLoading, setGroceryLoading] = useState(false);
   const [notificationsEnabled, setNotificationsEnabled] = useState(true);
+  const [riceSupplyQty, setRiceSupplyQty] = useState("");
+  const [wheatSupplyQty, setWheatSupplyQty] = useState("");
+  const [showStockCalendar, setShowStockCalendar] = useState(false);
+
+const [calendarMonth, setCalendarMonth] = useState(
+  () => new Date(new Date().getFullYear(), new Date().getMonth(), 1)
+);
+
+const [selectedCalendarDate, setSelectedCalendarDate] = useState(
+  () => {
+    const today = new Date();
+    return `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  }
+);
+
+  const [stockHistoryRecords, setStockHistoryRecords] = useState(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem("stockHistory") || "[]");
+      return Array.isArray(saved) ? saved : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const [fraudAlerts, setFraudAlerts] = useState(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem("fraudAlerts") || "[]");
+      return Array.isArray(saved) ? saved : [];
+    } catch {
+      return [];
+    }
+  });
 
   const t = (key) => translations[language]?.[key] || key;
+  useEffect(() => {
+  if (page === "Entitlement" && authenticated && beneficiary) {
+    const timer = setTimeout(() => {
+      setPage("Ration Distribution");
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }
+}, [page, authenticated, beneficiary]);
+  // Load Grocery Benefit requests from backend
+async function loadGroceryRequests() {
+  try {
+    setGroceryLoading(true);
+
+    const response = await fetch(
+      `${API_URL}/api/grocery-benefit-requests`
+    );
+
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error("Could not load requests.");
+    }
+
+    setGroceryRequests(result.requests || []);
+  } catch (error) {
+    console.error("Grocery request loading error:", error);
+    setGroceryMessage("Unable to load Grocery Benefit requests.");
+  } finally {
+    setGroceryLoading(false);
+  }
+}
+
+// Submit Grocery Benefit request
+async function submitGroceryRequest() {
+  if (!beneficiary) {
+    setGroceryMessage(
+      "Please search and select a customer first."
+    );
+    return;
+  }
+
+  try {
+    setGroceryLoading(true);
+    setGroceryMessage("");
+
+    const response = await fetch(
+      `${API_URL}/api/grocery-benefit-requests`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          shopkeeperName: "Demo Shopkeeper",
+          beneficiaryId: beneficiary.card,
+          beneficiaryName: beneficiary.name,
+          requestType: "Grocery Benefit",
+        }),
+      }
+    );
+
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || "Request failed.");
+    }
+
+    setGroceryMessage(
+      "Grocery Benefit request submitted successfully!"
+    );
+
+    await loadGroceryRequests();
+
+  } catch (error) {
+    console.error("Grocery request submission error:", error);
+
+    setGroceryMessage(
+      error.message || "Could not submit request."
+    );
+  } finally {
+    setGroceryLoading(false);
+  }
+}
 
   const pendingTransactions = useMemo(
     () =>
@@ -1119,8 +706,7 @@ function App() {
 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [online, loading, pendingTransactions.length]);
-
-  // Search for the demo beneficiary.
+    // Search for the demo beneficiary.
   function handleSearch(event) {
     event.preventDefault();
 
@@ -1130,10 +716,11 @@ function App() {
 
     if (searchCard.trim().toUpperCase() === DEMO_BENEFICIARY.card) {
       setBeneficiary(DEMO_BENEFICIARY);
-      setSearchMessage("Beneficiary found successfully.");
+      setSearchMessage("Customer found successfully.");
+      setPage("Authentication");
     } else {
       setSearchMessage(
-        "Beneficiary not found. Try demo card RC1001."
+        "Customer not found. Try demo card RC1001."
       );
     }
   }
@@ -1143,7 +730,7 @@ function App() {
     event?.preventDefault();
 
     if (!beneficiary) {
-      setSearchMessage("Search for a beneficiary first.");
+      setSearchMessage("Search for a customer first.");
       return;
     }
 
@@ -1178,6 +765,7 @@ function App() {
 
       setAuthenticated(true);
       setSearchMessage("Device biometric verification successful!");
+      setPage("Entitlement");
     } catch (error) {
       console.error("Biometric verification error:", error);
       setAuthenticated(false);
@@ -1194,7 +782,7 @@ function App() {
 
     if (!beneficiary || !authenticated) {
       setDistributionMessage(
-        "Please authenticate the beneficiary first."
+        "Please authenticate the customer first."
       );
       return;
     }
@@ -1270,19 +858,23 @@ function App() {
         existingStockHistory = [];
       }
 
+      const updatedStockHistory = [
+        {
+          id: transaction.id,
+          date: transaction.date,
+          activity: "Distributed",
+          rice: -rice,
+          wheat: -wheat,
+        },
+        ...existingStockHistory,
+      ];
+
       localStorage.setItem(
         "stockHistory",
-        JSON.stringify([
-          {
-            id: transaction.id,
-            date: transaction.date,
-            activity: "Distributed",
-            rice: -rice,
-            wheat: -wheat,
-          },
-          ...existingStockHistory,
-        ])
+        JSON.stringify(updatedStockHistory)
       );
+
+      setStockHistoryRecords(updatedStockHistory);
 
       setTransactions((previous) => [
         transaction,
@@ -1309,18 +901,197 @@ function App() {
     }
   }
 
-  function renderBeneficiaryDetails() {
+  function handleGovernmentRiceSupply(event) {
+  event.preventDefault();
+
+  const rice = Number(riceSupplyQty);
+  const wheat = Number(wheatSupplyQty);
+
+  if (
+    riceSupplyQty === "" ||
+    wheatSupplyQty === "" ||
+    !Number.isFinite(rice) ||
+    !Number.isFinite(wheat) ||
+    rice < 0 ||
+    wheat < 0 ||
+    (rice === 0 && wheat === 0)
+  ) {
+    window.alert("Enter valid rice or wheat quantities.");
+    return;
+  }
+
+  const currentRice = Number(localStorage.getItem("riceStock") ?? 500);
+  const currentWheat = Number(localStorage.getItem("wheatStock") ?? 300);
+
+  const entry = {
+    id: "GOV-SUPPLY-" + Date.now(),
+    date: new Date().toLocaleString(),
+    activity: "Received from Government",
+    rice,
+    wheat,
+  };
+
+  const updatedHistory = [entry, ...stockHistoryRecords];
+
+  localStorage.setItem("riceStock", String(currentRice + rice));
+  localStorage.setItem("wheatStock", String(currentWheat + wheat));
+  localStorage.setItem("stockHistory", JSON.stringify(updatedHistory));
+
+  setStockHistoryRecords(updatedHistory);
+  setRiceSupplyQty("");
+  setWheatSupplyQty("");
+
+  window.alert("Government supply recorded successfully.");
+}
+  function reportSuspiciousCustomer() {
+    if (!beneficiary) return;
+
+    const confirmed = window.confirm(
+      "Report this customer for verification? This is only a suspicion report, not proof that the customer is fake."
+    );
+
+    if (!confirmed) return;
+
+    const alertRecord = {
+      id: "ALERT-" + Date.now(),
+      customer: beneficiary.name,
+      card: beneficiary.card,
+      date: new Date().toLocaleString(),
+      message:
+        "This customer has been reported for verification. Please verify with authorized records.",
+    };
+
+    const updatedAlerts = [alertRecord, ...fraudAlerts];
+
+    setFraudAlerts(updatedAlerts);
+    localStorage.setItem("fraudAlerts", JSON.stringify(updatedAlerts));
+
+    window.alert(
+      "Suspicious customer report saved on this device. Area-wide notifications are not connected yet."
+    );
+  }
+
+  const totalRiceReceived = stockHistoryRecords
+    .filter((item) => item.activity === "Received from Government")
+    .reduce((total, item) => total + Number(item.rice || 0), 0);
+
+  const totalRiceDistributed = stockHistoryRecords
+    .filter((item) => item.activity === "Distributed")
+    .reduce((total, item) => total + Math.abs(Number(item.rice || 0)), 0);
+
+  const currentRiceBalance = Number(
+    localStorage.getItem("riceStock") ?? 500
+  );
+    function renderGovernmentRiceHistory() {
+    return (
+      <>
+        <div style={styles.grid}>
+          <StatCard
+            title={t("Government Rice Supply")}
+            value={`${totalRiceReceived} kg`}
+          />
+          <StatCard
+            title={t("Rice Distributed (kg)")}
+            value={`${totalRiceDistributed} kg`}
+          />
+          <StatCard
+            title={t("Remaining Rice (kg)")}
+            value={`${currentRiceBalance} kg`}
+          />
+        </div>
+
+        <div style={styles.card}>
+          <h3 style={{ marginTop: 0 }}>
+            {t("Record Government Supply")}
+          </h3>
+
+      <form onSubmit={handleGovernmentRiceSupply}>
+  <label style={styles.label}>
+    {t("Rice Received (kg)")}
+  </label>
+
+  <input
+    style={styles.input}
+    type="number"
+    min="0"
+    step="0.1"
+    value={riceSupplyQty}
+    onChange={(event) => setRiceSupplyQty(event.target.value)}
+    placeholder="Enter rice quantity received from government"
+  />
+
+  <label style={styles.label}>
+    Wheat Received (kg)
+  </label>
+
+  <input
+    style={styles.input}
+    type="number"
+    min="0"
+    step="0.1"
+    value={wheatSupplyQty}
+    onChange={(event) => setWheatSupplyQty(event.target.value)}
+    placeholder="Enter wheat quantity received from government"
+  />
+
+  <button style={styles.button} type="submit">
+    {t("Record Government Supply")}
+  </button>
+</form>
+             
+        </div>
+
+        <div style={styles.card}>
+          <h3 style={{ marginTop: 0 }}>
+            {t("Supply History")}
+          </h3>
+
+          {stockHistoryRecords.length === 0 ? (
+            <p>{t("No transactions available yet.")}</p>
+          ) : (
+            <div style={styles.tableWrap}>
+              <table style={styles.table}>
+                <thead>
+                  <tr>
+                    <th style={styles.th}>{t("Date")}</th>
+                    <th style={styles.th}>Activity</th>
+                    <th style={styles.th}>{t("Rice (kg)")}</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  {stockHistoryRecords.map((item) => (
+                    <tr key={item.id}>
+                      <td style={styles.td}>{item.date}</td>
+                      <td style={styles.td}>{t(item.activity)}</td>
+                      <td style={styles.td}>
+                        {item.activity === "Distributed"
+                          ? Math.abs(Number(item.rice || 0))
+                          : Number(item.rice || 0)}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+      </>
+    );
+  }
+
+  function renderCustomerDetails() {
     if (!beneficiary) return null;
 
     return (
       <div
         style={{
           ...styles.card,
-          borderLeft: "4px solid #A64D79",
+          borderLeft: "4px solid #1769A8",
         }}
       >
         <h3 style={{ marginTop: 0 }}>
-          {t("Beneficiary Details")}
+          {t("Customer Details")}
         </h3>
 
         <p>
@@ -1348,7 +1119,7 @@ function App() {
       <>
         <div style={styles.card}>
           <h3 style={{ marginTop: 0 }}>
-            {t("Search Beneficiary")}
+            {t("Search Customer")}
           </h3>
 
           <form onSubmit={handleSearch}>
@@ -1377,85 +1148,208 @@ function App() {
           )}
         </div>
 
-        {renderBeneficiaryDetails()}
+        {renderCustomerDetails()}
       </>
     );
   }
 
-  function renderDashboard() {
-    return (
-      <>
-        <div className="dashboard-stats-grid" style={styles.grid}>
-          <StatCard
-            title={t("Total Beneficiaries")}
-            value="1"
-            note={t("Demo record")}
-          />
 
-          <StatCard
-            title={t("Transactions")}
-            value={transactions.length}
-            note={t("Saved in this browser")}
-          />
+function renderDashboard() {
+  const dashboardCard = {
+    background: "#FFFFFF",
+    border: "1px solid #17191F",
+    borderRadius: "14px",
+    padding: "24px",
+    textAlign: "center",
+    boxShadow: "0 3px 10px rgba(46,125,50,0.08)",
+  };
 
-          <StatCard
-            title={t("Pending Transactions")}
-            value={pendingTransactions.length}
-            note={t("Awaiting server sync")}
-          />
+  const dashboardButton = {
+    background: "#1769A8",
+    color: "#FFFFFF",
+    border: "none",
+    padding: "10px 20px",
+    borderRadius: "7px",
+    cursor: "pointer",
+    marginTop: "12px",
+  };
 
-          <StatCard
-            title={t("Connection")}
-            value={online ? t("Online") : t("Offline")}
-            note={t("Live browser connection status")}
-          />
+  return (
+    <>
+      {/* Welcome Banner */}
+      <div
+        style={{
+          background: "linear-gradient(135deg, #1769A8, #3C8DCA)",
+          color: "#FFFFFF",
+          padding: "35px 20px",
+          borderRadius: "14px",
+          textAlign: "center",
+          marginBottom: "25px",
+        }}
+      >
+        <h2>Welcome to Smart Ration System 👋</h2>
+        <p>Your ration services in one place</p>
+      </div>
+
+      {/* Dashboard Overview */}
+      <h2 style={{ color: "#123B63" }}>
+        Dashboard Overview
+      </h2>
+
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+          gap: "20px",
+          marginBottom: "25px",
+        }}
+      >
+        <div style={dashboardCard}>
+          <h2>👥</h2>
+          <h3>Total Customers</h3>
+          <h2 style={{ color: "#1769A8" }}>1</h2>
+          <p>Registered demo customer</p>
+          <button
+            style={dashboardButton}
+            onClick={() => setPage("Customer Search")}
+          >
+            View Details →
+          </button>
         </div>
 
-        <div style={styles.card}>
-          <h3 style={{ marginTop: 0 }}>
-            {t("Welcome, Shopkeeper!")}
-          </h3>
-
-          <p>
-            {t(
-              "Search beneficiaries, verify identity, check entitlement, distribute ration, and view saved transactions."
-            )}
-          </p>
-
-          <p style={styles.muted}>
-            {t("Demo beneficiary card")}:{" "}
-            <strong>RC1001</strong>
-          </p>
-
+        <div style={dashboardCard}>
+          <h2>📋</h2>
+          <h3>Transactions</h3>
+          <h2 style={{ color: "#1769A8" }}>
+            {transactions.length}
+          </h2>
+          <p>Monitor ration distribution</p>
           <button
-            style={styles.button}
-            onClick={() => setPage("Beneficiary Search")}
+            style={dashboardButton}
+            onClick={() => setPage("Transactions")}
           >
-            {t("Search Beneficiary")}
-          </button>
-
-          <button
-            style={styles.secondaryButton}
-            onClick={() => setPage("Ration Distribution")}
-          >
-            {t("Ration Distribution")}
+            View History →
           </button>
         </div>
-      </>
-    );
-  }
+
+        <div style={dashboardCard}>
+          <h2>🔄</h2>
+          <h3>Pending Transactions</h3>
+          <h2 style={{ color: "#1769A8" }}>
+            {pendingTransactions.length}
+          </h2>
+          <p>Awaiting server synchronization</p>
+          <button
+            style={dashboardButton}
+            onClick={() => setPage("Pending Transactions")}
+          >
+            View Status →
+          </button>
+        </div>
+
+        <div style={dashboardCard}>
+          <h2>🌐</h2>
+          <h3>Connection Status</h3>
+          <h2 style={{ color: online ? "#1769A8" : "#D32F2F" }}>
+            {online ? "Online" : "Offline"}
+          </h2>
+          <p>Live browser connection status</p>
+        </div>
+      </div>
+
+      {/* Welcome and Quick Actions */}
+      <div style={styles.card}>
+        <h3>Welcome, Shopkeeper!</h3>
+
+        <p>
+          Search customers, verify identity, check entitlement,
+          distribute ration, and view saved transactions.
+        </p>
+
+        <p style={styles.muted}>
+          Demo customer card: <strong>RC1001</strong>
+        </p>
+
+        <button
+          style={styles.button}
+          onClick={() => setPage("Customer Search")}
+        >
+          Search Customer
+        </button>
+
+        <button
+          style={styles.secondaryButton}
+          onClick={() => setPage("Ration Distribution")}
+        >
+          Ration Distribution
+        </button>
+      </div>
+
+      {/* Government Rice History */}
+      <div style={styles.card}>
+        <h3>Government Rice History</h3>
+
+        <p>
+          Government Rice Supply: <strong>{totalRiceReceived} kg</strong>
+          {" | "}
+          Rice Distributed: <strong>{totalRiceDistributed} kg</strong>
+          {" | "}
+          Remaining Rice: <strong>{currentRiceBalance} kg</strong>
+        </p>
+
+        <button
+          style={styles.button}
+          onClick={() => setPage("Government Rice History")}
+        >
+          Supply History →
+        </button>
+      </div>
+
+      {/* Security Alerts */}
+      <div style={styles.card}>
+        <h3>🔔 Security Alerts</h3>
+
+        <p style={styles.muted}>
+          Area alert preview (this device only)
+        </p>
+
+        {fraudAlerts.length === 0 ? (
+          <p>No security alerts.</p>
+        ) : (
+          fraudAlerts.slice(0, 5).map((alertItem) => (
+            <div
+              key={alertItem.id}
+              style={{
+                ...styles.message,
+                background: "#FFF4E5",
+                color: "#8A4B08",
+              }}
+            >
+              <strong>{alertItem.customer}</strong>{" "}
+              ({alertItem.card}) — {alertItem.date}
+
+              <p style={{ marginBottom: 0 }}>
+                {t(alertItem.message)}
+              </p>
+            </div>
+          ))
+        )}
+      </div>
+    </>
+  );
+}
 
   function renderAuthentication() {
     return (
       <div style={styles.card}>
         <h3 style={{ marginTop: 0 }}>
-          {t("Beneficiary Authentication")}
+          {t("Customer Authentication")}
         </h3>
 
         {beneficiary ? (
           <>
             <p>
-              {t("Beneficiary")}:{" "}
+              {t("Customer")}:{" "}
               <strong>{beneficiary.name}</strong>
             </p>
 
@@ -1470,36 +1364,50 @@ function App() {
 
             <button
               style={styles.button}
-              onClick={() => handleAuthentication(null, "fingerprint")}
+              onClick={() =>
+                handleAuthentication(null, "fingerprint")
+              }
             >
               🔐 Verify with Fingerprint
             </button>
 
             <button
               style={styles.secondaryButton}
-              onClick={() => handleAuthentication(null, "face")}
+              onClick={() =>
+                handleAuthentication(null, "face")
+              }
             >
               😊 Verify with Face Recognition
             </button>
 
+            <button
+              style={{
+                ...styles.secondaryButton,
+                marginTop: "12px",
+              }}
+              onClick={reportSuspiciousCustomer}
+            >
+              ⚠️ {t("Report Suspicious Customer")}
+            </button>
+
             <p style={styles.muted}>
-              Device biometrics verify the device user; they do not independently verify the ration-card holder.
+              Device biometrics verify the device user; they do
+              not independently verify the ration-card holder.
             </p>
 
             {authenticated && (
               <div style={styles.message}>
-                {t("Beneficiary authenticated successfully.")}
+                {t("Customer authenticated successfully.")}
               </div>
             )}
           </>
         ) : (
-          <p>{t("Search for a beneficiary first.")}</p>
+          <p>{t("Search for a customer first.")}</p>
         )}
       </div>
     );
   }
-
-  function renderEntitlement() {
+    function renderEntitlement() {
     return (
       <div style={styles.card}>
         <h3 style={{ marginTop: 0 }}>
@@ -1509,7 +1417,7 @@ function App() {
         {beneficiary ? (
           <>
             <p>
-              <strong>{t("Beneficiary")}:</strong>{" "}
+              <strong>{t("Customer")}:</strong>{" "}
               {beneficiary.name}
             </p>
 
@@ -1531,7 +1439,7 @@ function App() {
             </div>
           </>
         ) : (
-          <p>{t("Search for a beneficiary first.")}</p>
+          <p>{t("Search for a customer first.")}</p>
         )}
       </div>
     );
@@ -1547,7 +1455,7 @@ function App() {
         {beneficiary ? (
           <>
             <p>
-              <strong>{t("Beneficiary")}:</strong>{" "}
+              <strong>{t("Customer")}:</strong>{" "}
               {beneficiary.name}
             </p>
 
@@ -1558,7 +1466,9 @@ function App() {
 
             <p>
               <strong>{t("Authentication")}:</strong>{" "}
-              {authenticated ? t("Verified") : t("Not verified")}
+              {authenticated
+                ? t("Verified")
+                : t("Not verified")}
             </p>
 
             <form onSubmit={handleDistribution}>
@@ -1600,7 +1510,7 @@ function App() {
             </form>
           </>
         ) : (
-          <p>{t("Search for a beneficiary first.")}</p>
+          <p>{t("Search for a customer first.")}</p>
         )}
 
         {distributionMessage && (
@@ -1611,7 +1521,19 @@ function App() {
       </div>
     );
   }
-    function renderTransactions(list = transactions) {
+
+  function renderTransactions(list = transactions) {
+    const approvedGroceryRequests = groceryRequests.filter(
+      (item) =>
+        item.status === "Approved" &&
+        Number(item.approvedAmount) > 0
+    );
+
+    const totalGroceryAmount = approvedGroceryRequests.reduce(
+      (total, item) => total + Number(item.approvedAmount),
+      0
+    );
+
     return (
       <div style={styles.card}>
         <div style={styles.topbar}>
@@ -1637,7 +1559,61 @@ function App() {
             {syncMessage}
           </div>
         )}
+<div style={styles.card}>
+  <h3>Grocery Money Transactions</h3>
 
+  <h2 style={{ color: "#1769A8" }}>
+    Total Approved Amount: ₹{totalGroceryAmount.toFixed(2)}
+  </h2>
+
+  <p>
+    Total Approved Transactions: {approvedGroceryRequests.length}
+  </p>
+</div>
+<div style={styles.card}>
+  <h3>Grocery Money History</h3>
+
+  {approvedGroceryRequests.length === 0 ? (
+    <p>No approved grocery money transactions available yet.</p>
+  ) : (
+    <div style={styles.tableWrap}>
+      <table style={styles.table}>
+        <thead>
+          <tr>
+            <th style={styles.th}>Beneficiary</th>
+            <th style={styles.th}>Ration Card</th>
+            <th style={styles.th}>Amount (₹)</th>
+            <th style={styles.th}>Approval Date</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {approvedGroceryRequests.map((item) => (
+            <tr key={item.requestId}>
+              <td style={styles.td}>
+                {item.beneficiaryName}
+              </td>
+
+              <td style={styles.td}>
+                {item.beneficiaryId}
+              </td>
+
+              <td style={styles.td}>
+                ₹{Number(item.approvedAmount).toFixed(2)}
+              </td>
+
+              <td style={styles.td}>
+                {item.approvedAt
+                  ? new Date(item.approvedAt).toLocaleString()
+                  : "Date unavailable"}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+</div>
         {loading ? (
           <p>{t("Loading saved transactions...")}</p>
         ) : list.length === 0 ? (
@@ -1652,7 +1628,7 @@ function App() {
                   </th>
 
                   <th style={styles.th}>
-                    {t("Beneficiary")}
+                    {t("Customer")}
                   </th>
 
                   <th style={styles.th}>
@@ -1716,8 +1692,7 @@ function App() {
       </div>
     );
   }
-
-  function renderPendingTransactions() {
+    function renderPendingTransactions() {
     return (
       <>
         <div style={styles.card}>
@@ -1763,17 +1738,24 @@ function App() {
         <h3 style={{ marginTop: 0 }}>
           {t("Shop Stock")}
         </h3>
+
         <p>Stock management module is not connected yet.</p>
+
         <p style={styles.muted}>
-          A backend stock database and stock APIs are required to enable this module.
+          A backend stock database and stock APIs are required
+          to enable this module.
         </p>
       </div>
     );
   }
 
   function handleLogout() {
-    const confirmed = window.confirm("Are you sure you want to log out?");
+    const confirmed = window.confirm(
+      "Are you sure you want to log out?"
+    );
+
     if (!confirmed) return;
+
     setAuthenticated(false);
     setBeneficiary(null);
     setSearchCard("");
@@ -1817,73 +1799,112 @@ function App() {
     return (
       <div style={{ ...styles.card, padding: "24px" }}>
         <div style={{ marginBottom: "24px" }}>
-          <h2 style={{
-            margin: "0 0 8px",
-            color: "#493653",
-            fontSize: "25px",
-          }}>
+          <h2
+            style={{
+              margin: "0 0 8px",
+              color: "#493653",
+              fontSize: "25px",
+            }}
+          >
             ⚙️ Settings
           </h2>
-          <p style={{
-            color: "#718096",
-            fontSize: "14px",
-            margin: 0,
-          }}>
+
+          <p
+            style={{
+              color: "#718096",
+              fontSize: "14px",
+              margin: 0,
+            }}
+          >
             Manage your language, account, notifications and app preferences.
           </p>
         </div>
 
-        <div style={{
-          ...sectionStyle,
-          background: "#FBF8FD",
-          borderColor: "#DCD0E8",
-        }}>
+        <div
+          style={{
+            ...sectionStyle,
+            background: "#FBF8FD",
+            borderColor: "#DCD0E8",
+          }}
+        >
           <h3 style={headingStyle}>🌐 Language</h3>
+
           <p style={descriptionStyle}>
             Select the language you want to use throughout the application.
           </p>
-          <label style={styles.label}>Choose application language</label>
+
+          <label style={styles.label}>
+            Choose application language
+          </label>
+
           <select
             style={{ ...styles.select, maxWidth: "360px" }}
             value={language}
             onChange={(event) => setLanguage(event.target.value)}
           >
             {languages.map((item) => (
-              <option key={item} value={item}>{item}</option>
+              <option key={item} value={item}>
+                {item}
+              </option>
             ))}
           </select>
-          <p style={{
-            color: "#718096",
-            fontSize: "12px",
-            marginBottom: 0,
-          }}>
+
+          <p
+            style={{
+              color: "#718096",
+              fontSize: "12px",
+              marginBottom: 0,
+            }}
+          >
             Current language: <strong>{language}</strong>
           </p>
         </div>
 
         <div style={gridStyle}>
           <div style={sectionStyle}>
+  <h3 style={headingStyle}>📅 Stock Calendar</h3>
+
+  <p style={descriptionStyle}>
+    View daily government stock received, ration distributed,
+    and remaining rice and wheat.
+  </p>
+
+  <button
+    style={styles.button}
+    onClick={() => setShowStockCalendar((current) => !current)}
+  >
+    {showStockCalendar ? "Hide Stock Calendar" : "Open Stock Calendar"}
+  </button>
+</div>
+          <div style={sectionStyle}>
             <h3 style={headingStyle}>👤 My Account</h3>
+
             <p style={descriptionStyle}>
               View the shopkeeper account currently used in this demo.
             </p>
+
             <p style={{ margin: "8px 0", fontSize: "14px" }}>
               <strong>Account:</strong> {t("Demo Shopkeeper")}
             </p>
-            <p style={{
-              color: "#718096",
-              fontSize: "12px",
-              marginBottom: 0,
-            }}>
+
+            <p
+              style={{
+                color: "#718096",
+                fontSize: "12px",
+                marginBottom: 0,
+              }}
+            >
               Demo account information. Real profile editing is not connected yet.
             </p>
           </div>
 
           <div style={sectionStyle}>
             <h3 style={headingStyle}>📩 Complaints & Support</h3>
+
             <p style={descriptionStyle}>
               Open shop-related requests, registration and approval options.
             </p>
+
             <button
               style={styles.button}
               onClick={() => setPage("Complaints & Requests")}
@@ -1894,38 +1915,53 @@ function App() {
 
           <div style={sectionStyle}>
             <h3 style={headingStyle}>🔔 Notifications</h3>
+
             <p style={descriptionStyle}>
               Choose whether you want the app notification preference enabled.
             </p>
+
             <p style={{ fontSize: "14px", margin: "8px 0 14px" }}>
-              Status: <strong>{notificationsEnabled ? "ON" : "OFF"}</strong>
+              Status:{" "}
+              <strong>
+                {notificationsEnabled ? "ON" : "OFF"}
+              </strong>
             </p>
+
             <button
               style={styles.secondaryButton}
-              onClick={() => setNotificationsEnabled((current) => !current)}
+              onClick={() =>
+                setNotificationsEnabled((current) => !current)
+              }
             >
               {notificationsEnabled ? "Turn OFF" : "Turn ON"}
             </button>
-            <p style={{
-              color: "#718096",
-              fontSize: "12px",
-              marginBottom: 0,
-            }}>
+
+            <p
+              style={{
+                color: "#718096",
+                fontSize: "12px",
+                marginBottom: 0,
+              }}
+            >
               This saves an app preference. Push notifications are not connected yet.
             </p>
           </div>
 
           <div style={sectionStyle}>
             <h3 style={headingStyle}>🔐 Security & Privacy</h3>
+
             <p style={descriptionStyle}>
               Understand how device verification works in this application.
             </p>
-            <p style={{
-              color: "#718096",
-              fontSize: "13px",
-              lineHeight: 1.6,
-              marginBottom: 0,
-            }}>
+
+            <p
+              style={{
+                color: "#718096",
+                fontSize: "13px",
+                lineHeight: 1.6,
+                marginBottom: 0,
+              }}
+            >
               Fingerprint or face verification uses your device's biometric
               authentication. It does not independently verify a ration beneficiary.
             </p>
@@ -1933,36 +1969,298 @@ function App() {
 
           <div style={sectionStyle}>
             <h3 style={headingStyle}>ℹ️ App Information</h3>
+
             <p style={descriptionStyle}>
               Check the current application and connection details.
             </p>
+
             <p style={{ fontSize: "14px", margin: "8px 0" }}>
               <strong>Application:</strong> Smart Ration Management System
             </p>
+
             <p style={{ fontSize: "14px", margin: "8px 0" }}>
               <strong>Connection:</strong>{" "}
               {online ? "Online" : "Offline"}
             </p>
+
             <p style={{ fontSize: "14px", margin: "8px 0 0" }}>
               <strong>Storage:</strong> Browser IndexedDB
             </p>
           </div>
         </div>
+        <div style={{ ...sectionStyle, marginTop: "20px" }}>
+  <h3 style={headingStyle}>💰 Grocery Benefit Amount History</h3>
 
-        <div style={{
-          ...sectionStyle,
-          marginTop: "20px",
-          borderColor: "#E8C8D0",
-          background: "#FFF9FA",
-        }}>
-          <h3 style={{ ...headingStyle, color: "#A04465" }}>
+  {(() => {
+    const approved = groceryRequests.filter(
+      (item) =>
+        item.status === "Approved" &&
+        Number(item.approvedAmount) > 0
+    );
+
+    const total = approved.reduce(
+      (sum, item) => sum + Number(item.approvedAmount),
+      0
+    );
+
+    return (
+      <>
+        <h2 style={{ color: "#1769A8" }}>
+          Total Approved Amount: ₹{total.toFixed(2)}
+        </h2>
+
+        <p>
+          Total Transactions: {approved.length}
+        </p>
+
+        {approved.length === 0 ? (
+          <p>No approved grocery transactions available yet.</p>
+        ) : (
+          <div style={styles.tableWrap}>
+            <table style={styles.table}>
+              <thead>
+                <tr>
+                  <th style={styles.th}>Beneficiary</th>
+                  <th style={styles.th}>Ration Card</th>
+                  <th style={styles.th}>Amount</th>
+                  <th style={styles.th}>Approval Date</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                {approved.map((item) => (
+                  <tr key={item.requestId}>
+                    <td style={styles.td}>{item.beneficiaryName}</td>
+                    <td style={styles.td}>{item.beneficiaryId}</td>
+                    <td style={styles.td}>
+                      ₹{Number(item.approvedAmount).toFixed(2)}
+                    </td>
+                    <td style={styles.td}>
+                      {item.approvedAt
+                        ? new Date(item.approvedAt).toLocaleString()
+                        : "Date unavailable"}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </>
+    );
+  })()}
+</div>
+{showStockCalendar && (
+  <div style={{ ...sectionStyle, marginTop: "20px" }}>
+    <h3 style={headingStyle}>📅 Monthly Stock Calendar</h3>
+
+    <div style={{
+      display: "flex",
+      justifyContent: "space-between",
+      alignItems: "center",
+      gap: "10px",
+      marginBottom: "16px",
+    }}>
+      <button
+        style={styles.secondaryButton}
+        onClick={() =>
+          setCalendarMonth((current) =>
+            new Date(current.getFullYear(), current.getMonth() - 1, 1)
+          )
+        }
+      >
+        ← Previous
+      </button>
+
+      <strong>
+        {calendarMonth.toLocaleString("en-IN", {
+          month: "long",
+          year: "numeric",
+        })}
+      </strong>
+
+      <button
+        style={styles.secondaryButton}
+        onClick={() =>
+          setCalendarMonth((current) =>
+            new Date(current.getFullYear(), current.getMonth() + 1, 1)
+          )
+        }
+      >
+        Next →
+      </button>
+    </div>
+
+    <div style={{
+      display: "grid",
+      gridTemplateColumns: "repeat(7, minmax(0, 1fr))",
+      gap: "6px",
+      textAlign: "center",
+    }}>
+      {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((day) => (
+        <strong key={day} style={{ padding: "8px 0", fontSize: "12px" }}>
+          {day}
+        </strong>
+      ))}
+
+      {Array.from({
+        length: new Date(
+          calendarMonth.getFullYear(),
+          calendarMonth.getMonth(),
+          1
+        ).getDay(),
+      }).map((_, index) => (
+        <div key={`empty-${index}`} />
+      ))}
+
+      {Array.from({
+        length: new Date(
+          calendarMonth.getFullYear(),
+          calendarMonth.getMonth() + 1,
+          0
+        ).getDate(),
+      }).map((_, index) => {
+        const day = index + 1;
+        const dateKey = `${calendarMonth.getFullYear()}-${String(
+          calendarMonth.getMonth() + 1
+        ).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+
+        const hasRecords = stockHistoryRecords.some((item) => {
+          const parsed = new Date(item.date);
+          return !Number.isNaN(parsed.getTime()) &&
+            `${parsed.getFullYear()}-${String(parsed.getMonth() + 1).padStart(2, "0")}-${String(parsed.getDate()).padStart(2, "0")}` === dateKey;
+        });
+
+        return (
+          <button
+            key={dateKey}
+            onClick={() => setSelectedCalendarDate(dateKey)}
+            style={{
+              padding: "12px 2px",
+              borderRadius: "8px",
+              border: selectedCalendarDate === dateKey
+                ? "2px solid #1769A8"
+                : "1px solid #E8E1ED",
+              background: selectedCalendarDate === dateKey
+                ? "#F3E5F0"
+                : hasRecords ? "#F7F0FA" : "#FFFFFF",
+              color: "#123B63",
+              cursor: "pointer",
+            }}
+          >
+            {day}
+            {hasRecords && (
+              <div style={{ color: "#1769A8", fontSize: "10px" }}>●</div>
+            )}
+          </button>
+        );
+      })}
+    </div>
+
+    <h4 style={{ marginTop: "20px" }}>
+      Details: {selectedCalendarDate}
+    </h4>
+
+    {(() => {
+      const dailyRecords = stockHistoryRecords.filter((item) => {
+        const parsed = new Date(item.date);
+        if (Number.isNaN(parsed.getTime())) return false;
+
+        const key = `${parsed.getFullYear()}-${String(parsed.getMonth() + 1).padStart(2, "0")}-${String(parsed.getDate()).padStart(2, "0")}`;
+        return key === selectedCalendarDate;
+      });
+
+      const receivedRice = dailyRecords
+        .filter((item) => item.activity === "Received from Government")
+        .reduce((sum, item) => sum + Number(item.rice || 0), 0);
+
+      const receivedWheat = dailyRecords
+        .filter((item) => item.activity === "Received from Government")
+        .reduce((sum, item) => sum + Number(item.wheat || 0), 0);
+
+      const distributedRice = dailyRecords
+        .filter((item) => item.activity === "Distributed")
+        .reduce((sum, item) => sum + Math.abs(Number(item.rice || 0)), 0);
+
+      const distributedWheat = dailyRecords
+        .filter((item) => item.activity === "Distributed")
+        .reduce((sum, item) => sum + Math.abs(Number(item.wheat || 0)), 0);
+        // Calculate stock balance at the end of the selected date.
+const laterRecords = stockHistoryRecords.filter((item) => {
+  const parsed = new Date(item.date);
+  if (Number.isNaN(parsed.getTime())) return false;
+
+  const key = `${parsed.getFullYear()}-${String(
+    parsed.getMonth() + 1
+  ).padStart(2, "0")}-${String(parsed.getDate()).padStart(2, "0")}`;
+
+  return key > selectedCalendarDate;
+});
+
+const laterRiceChange = laterRecords.reduce(
+  (sum, item) => sum + Number(item.rice || 0),
+  0
+);
+
+const laterWheatChange = laterRecords.reduce(
+  (sum, item) => sum + Number(item.wheat || 0),
+  0
+);
+
+const remainingRice =
+  Number(localStorage.getItem("riceStock") ?? 500) - laterRiceChange;
+
+const remainingWheat =
+  Number(localStorage.getItem("wheatStock") ?? 300) - laterWheatChange;
+
+      return (
+        <>
+          <p>Government received: Rice {receivedRice} kg | Wheat {receivedWheat} kg</p>
+          <p>Distributed: Rice {distributedRice} kg | Wheat {distributedWheat} kg</p>
+          <p>
+  Remaining stock: Rice {remainingRice} kg | Wheat {remainingWheat} kg
+</p>
+
+          {dailyRecords.length === 0 ? (
+            <p style={descriptionStyle}>No stock records for this date.</p>
+          ) : (
+            dailyRecords.map((item) => (
+              <p key={item.id} style={{ fontSize: "13px" }}>
+                {item.activity}: Rice {item.rice} kg, Wheat {item.wheat} kg
+              </p>
+            ))
+          )}
+        </>
+      );
+    })()}
+  </div>
+)}
+        <div
+          style={{
+            ...sectionStyle,
+            marginTop: "20px",
+            borderColor: "#E8C8D0",
+            background: "#FFF9FA",
+          }}
+        >
+          <h3
+            style={{
+              ...headingStyle,
+              color: "#A04465",
+            }}
+          >
             🚪 Logout
           </h3>
+
           <p style={descriptionStyle}>
             Sign out of the current demo session and return to the authentication page.
           </p>
+
           <button
-            style={{ ...styles.button, background: "#A04465" }}
+            style={{
+              ...styles.button,
+              background: "#A04465",
+            }}
             onClick={handleLogout}
           >
             Logout
@@ -1971,49 +2269,106 @@ function App() {
       </div>
     );
   }
+    
+function renderComplaintsRequests() {
+  const requests = [
+    "Shopkeeper Requests",
+    "New Shop Registration",
+    "Grocery Shop Approval",
+    "Shop Details Update",
+    "Request to Participate in Grocery Benefits",
+  ];
 
-  function renderComplaintsRequests() {
-    const requests = [
-      "Shopkeeper Requests",
-      "New Shop Registration",
-      "Grocery Shop Approval",
-      "Shop Details Update",
-      "Request to Participate in Grocery Benefits",
-    ];
+  return (
+    <div style={styles.card}>
+      <h3 style={{ color: "#123B63" }}>
+        Complaints & Requests
+      </h3>
 
-    return (
-      <div style={styles.card}>
-        <h3 style={{ color: "#60465B" }}>
-          Complaints & Requests
-        </h3>
+      <div style={styles.grid}>
+        {requests.map((item) => (
+          <button
+            key={item}
+            style={styles.secondaryButton}
+            onClick={() => {
+              setRequestSection(item);
+              setGroceryMessage("");
 
-        <div style={styles.grid}>
-          {requests.map((item) => (
-            <button
-              key={item}
-              style={{
-                ...styles.secondaryButton,
-                padding: "18px",
-                minHeight: "75px",
-                fontSize: "15px",
-                textAlign: "center",
-              }}
-              onClick={() => setRequestSection(item)}
-            >
-              {item}
-            </button>
+              if (
+                item ===
+                "Request to Participate in Grocery Benefits"
+              ) {
+                loadGroceryRequests();
+              }
+            }}
+          >
+            {item}
+          </button>
+        ))}
+      </div>
+
+      {requestSection ===
+        "Request to Participate in Grocery Benefits" && (
+        <div style={styles.card}>
+          <h3>Grocery Benefit Request</h3>
+
+          {beneficiary ? (
+            <>
+              <p>Customer: {beneficiary.name}</p>
+              <p>Ration Card: {beneficiary.card}</p>
+
+              <button
+                style={styles.button}
+                onClick={submitGroceryRequest}
+                disabled={groceryLoading}
+              >
+                {groceryLoading
+                  ? "Please wait..."
+                  : "Submit Request to Government"}
+              </button>
+            </>
+          ) : (
+            <>
+              <p>Please search for a customer first.</p>
+              <button
+                style={styles.button}
+                onClick={() => setPage("Customer Search")}
+              >
+                Search Customer
+              </button>
+            </>
+          )}
+
+          {groceryMessage && (
+            <p>{groceryMessage}</p>
+          )}
+
+          <h3>Request Status</h3>
+
+          <button
+            style={styles.secondaryButton}
+            onClick={loadGroceryRequests}
+            disabled={groceryLoading}
+          >
+            Refresh Status
+          </button>
+
+          {groceryRequests.map((item) => (
+            <p key={item.requestId}>
+              {item.beneficiaryName} - {item.status}
+            </p>
           ))}
         </div>
+      )}
 
-        {requestSection && (
-          <div style={styles.message}>
-            Selected: {requestSection}
-          </div>
+      {requestSection &&
+        requestSection !==
+          "Request to Participate in Grocery Benefits" && (
+          <p>Selected: {requestSection}</p>
         )}
-      </div>
-    );
-  }
-
+    </div>
+  );
+}
   function renderReceipt() {
     if (!receipt) {
       return (
@@ -2048,7 +2403,7 @@ function App() {
         </p>
 
         <p>
-          <strong>{t("Beneficiary")}:</strong>{" "}
+          <strong>{t("Customer")}:</strong>{" "}
           {receipt.beneficiary}
         </p>
 
@@ -2098,59 +2453,67 @@ function App() {
     );
   }
 
-  function renderPage() {
-    switch (page) {
-      case "Dashboard":
-        return renderDashboard();
+  
+function renderPage() {
+  switch (page) {
+    case "Dashboard":
+      return renderDashboard();
 
-      case "Beneficiary Search":
-        return renderSearch();
+    case "Government Rice History":
+      return renderGovernmentRiceHistory();
 
-      case "Authentication":
-        return renderAuthentication();
+    case "Customer Search":
+      return renderSearch();
 
-      case "Entitlement":
-        return renderEntitlement();
+    case "Authentication":
+      return renderAuthentication();
 
-      case "Ration Distribution":
-        return renderDistribution();
+    case "Entitlement":
+      return renderEntitlement();
 
-      case "Complaints & Requests":
-        return renderComplaintsRequests();
+    case "Ration Distribution":
+      return renderDistribution();
 
-      case "Grocery Receipt Generation":
-      case "Receipt":
-        return renderReceipt();
+    case "Complaints & Requests":
+      return renderComplaintsRequests();
 
-      case "Transactions":
-        return renderTransactions();
+    case "Government Grocery Scheme Benefits":
+      return renderComplaintsRequests();
 
-      case "Pending Transactions":
-        return renderPendingTransactions();
+    case "Receipt":
+      return renderReceipt();
 
-      case "Stock":
-        return <Stock />;
+    case "Transactions":
+      return renderTransactions();
 
-      case "Settings":
-        return renderSettings();
+    case "Pending Transactions":
+      return renderPendingTransactions();
 
-      default:
-        return renderDashboard();
-    }
+    case "Stock":
+      return <Stock />;
+
+    case "Settings":
+      return renderSettings();
+
+    default:
+      return renderDashboard();
   }
+}
+
 
   return (
     <div className="app-layout" style={styles.app}>
       {mobileMenuOpen && (
-  <div
-    className="mobile-sidebar-overlay"
-    onClick={() => setMobileMenuOpen(false)}
-  />
-)}
+        <div
+          className="mobile-sidebar-overlay"
+          onClick={() => setMobileMenuOpen(false)}
+        />
+      )}
+
       <aside
-  className={`app-sidebar ${mobileMenuOpen ? "open" : ""}`}
-  style={styles.sidebar}
->
+        className={`app-sidebar ${mobileMenuOpen ? "open" : ""}`}
+        style={styles.sidebar}
+      >
         <div style={styles.logo}>
           🍚 Smart Ration
         </div>
@@ -2160,35 +2523,55 @@ function App() {
         </div>
 
         {menuItems.map((item) => (
-          <button
-            key={item}
-            onClick={() => {
-              setPage(item);
-              setMobileMenuOpen(false);
-              window.scrollTo({ top: 0, behavior: "instant" });
-            }}
-            style={{
-              ...styles.menuButton,
-              background:
-                page === item
-                  ? "rgba(255,255,255,0.22)"
-                  : "transparent",
-              fontWeight:
-                page === item ? "bold" : "normal",
-            }}
-          >
-            {t(item)}
-          </button>
-        ))}
+  <button
+    key={item}
+    onClick={() => {
+      setPage(item);
+
+      if (item === "Government Grocery Scheme Benefits") {
+  setRequestSection(
+    "Request to Participate in Grocery Benefits"
+  );
+  setGroceryMessage("");
+  loadGroceryRequests();
+}
+
+if (item === "Transactions") {
+  loadGroceryRequests();
+}
+if (item === "Settings") {
+  loadGroceryRequests();
+}
+      setMobileMenuOpen(false);
+
+      window.scrollTo({
+        top: 0,
+        behavior: "instant",
+      });
+    }}
+    style={{
+      ...styles.menuButton,
+      background:
+        page === item
+          ? "#1769A8"
+          : "transparent",
+      fontWeight:
+        page === item ? "bold" : "normal",
+    }}
+  >
+    {t(item)}
+  </button>
+))}
       </aside>
 
-<main className="app-main" style={styles.main}>
+      <main className="app-main" style={styles.main}>
         <button
-  className="mobile-menu-toggle"
-  onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
->
-  ☰ Menu
-</button>
+          className="mobile-menu-toggle"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
+          ☰ Menu
+        </button>
+
         <div style={styles.topbar}>
           <div>
             <h1 style={styles.heading}>
@@ -2224,6 +2607,6 @@ function App() {
       </main>
     </div>
   );
-}
 
+}
 export default App;
